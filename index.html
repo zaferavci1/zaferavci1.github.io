@@ -1,1357 +1,833 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zafer Avcı | Software Developer</title>
-  <meta name="description" content="Zafer Avcı'nın web, mobil, AI, veri ve otomasyon projelerine odaklanan kişisel yazılım geliştirici portfolyosu.">
+  <title>Zafer Avcı — Programmatic 3D Video Engineer &amp; Full-Stack AI Developer</title>
+  <meta name="description" content="Programmatic 3D video pipelines (Remotion 4, React Three Fiber, Three.js, whisper.cpp, FFmpeg) and production full-stack / AI automation systems (Next.js, TypeScript, Python, FastAPI, LangGraph, SwiftUI).">
   <meta name="author" content="Zafer Avcı">
   <link rel="canonical" href="https://zaferavci.me/">
-  <meta name="theme-color" content="#0b1018">
-  <meta property="og:title" content="Zafer Avcı | Software Developer">
-  <meta property="og:description" content="Web, mobil, AI, veri ve otomasyon projeleriyle desteklenen geliştirici portfolyosu.">
+  <meta name="theme-color" content="#0d111a">
+
+  <meta property="og:title" content="Zafer Avcı — Programmatic 3D Video Engineer &amp; Full-Stack AI Developer">
+  <meta property="og:description" content="Deterministic 3D video pipelines (Remotion 4, Three.js, whisper.cpp) and human-in-the-loop AI workflows &amp; full-stack platforms.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zaferavci.me/">
-  <meta property="og:image" content="https://zaferavci.me/assets/profile.jpeg">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Zafer Avcı | Software Developer">
-  <meta name="twitter:description" content="Web, mobil, AI, veri ve otomasyon projelerine odaklanan kişisel yazılım geliştirici portfolyosu.">
+  <meta property="og:image" content="https://zaferavci.me/assets/remotion-kit-cover.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zafer Avcı — Programmatic 3D Video &amp; Full-Stack AI Engineer">
+  <meta name="twitter:description" content="Remotion 4 + Three.js + whisper.cpp Linux Reels Starter Kit ($49), headless Linux benchmarks, and production AI workflows.">
+  <meta name="twitter:image" content="https://zaferavci.me/assets/remotion-kit-cover.webp">
+
   <link rel="icon" href="assets/profile.jpeg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: oklch(14% 0.018 250);
-      --bg-soft: oklch(18% 0.02 250);
-      --surface: oklch(21% 0.024 250);
-      --surface-strong: oklch(26% 0.027 250);
-      --text: oklch(95% 0.012 250);
-      --text-strong: oklch(99% 0.006 250);
-      --muted: oklch(75% 0.035 250);
-      --muted-2: oklch(64% 0.035 250);
-      --line: oklch(34% 0.033 250);
-      --line-soft: oklch(28% 0.026 250);
-      --accent: oklch(78% 0.14 158);
-      --accent-strong: oklch(84% 0.15 158);
-      --accent-ink: oklch(16% 0.025 158);
-      --accent-soft: oklch(78% 0.14 158 / 0.12);
-      --radius: 12px;
-      --radius-sm: 8px;
-      --container: 1180px;
-      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      --sans: "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-family: var(--sans);
-    }
-
-    @media (prefers-color-scheme: light) {
-      :root {
-        color-scheme: light;
-        --bg: oklch(97% 0.006 250);
-        --bg-soft: oklch(94% 0.01 250);
-        --surface: oklch(99% 0.004 250);
-        --surface-strong: oklch(94% 0.012 250);
-        --text: oklch(18% 0.02 250);
-        --text-strong: oklch(12% 0.018 250);
-        --muted: oklch(39% 0.035 250);
-        --muted-2: oklch(48% 0.035 250);
-        --line: oklch(82% 0.018 250);
-        --line-soft: oklch(88% 0.014 250);
-        --accent: oklch(58% 0.14 158);
-        --accent-strong: oklch(48% 0.13 158);
-        --accent-ink: oklch(98% 0.006 158);
-        --accent-soft: oklch(58% 0.14 158 / 0.12);
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      min-width: 320px;
-      margin: 0;
-      background:
-        radial-gradient(circle at 12% -8%, oklch(78% 0.14 158 / 0.16), transparent 28rem),
-        linear-gradient(135deg, var(--bg) 0%, var(--bg-soft) 50%, var(--bg) 100%);
-      color: var(--text);
-      font-family: var(--sans);
-      line-height: 1.65;
-      text-rendering: geometricPrecision;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background-image:
-        linear-gradient(oklch(100% 0 0 / 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, oklch(100% 0 0 / 0.025) 1px, transparent 1px);
-      background-size: 96px 96px;
-      mask-image: linear-gradient(to bottom, black 0%, transparent 72%);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 4px;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    h1,
-    h2,
-    h3,
-    p {
-      margin-top: 0;
-    }
-
-    h1,
-    h2,
-    h3 {
-      color: var(--text-strong);
-      letter-spacing: -0.025em;
-      line-height: 1.05;
-      text-wrap: balance;
-    }
-
-    p {
-      text-wrap: pretty;
-    }
-
-    .container {
-      width: min(var(--container), calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    .skip-link {
-      position: fixed;
-      top: 14px;
-      left: 14px;
-      z-index: 20;
-      padding: 10px 14px;
-      border-radius: var(--radius-sm);
-      background: var(--accent);
-      color: var(--accent-ink);
-      font-weight: 800;
-      transform: translateY(-150%);
-    }
-
-    .skip-link:focus {
-      transform: translateY(0);
-    }
-
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      border-bottom: 1px solid var(--line-soft);
-      background: oklch(from var(--bg) l c h / 0.82);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-    }
-
-    .nav-inner {
-      display: flex;
-      min-height: 72px;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: var(--text-strong);
-      font-weight: 800;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-    }
-
-    .brand-mark {
-      display: grid;
-      width: 38px;
-      height: 38px;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      color: var(--accent-strong);
-      font-family: var(--mono);
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 4px;
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .nav-links a {
-      border-radius: 999px;
-      padding: 8px 11px;
-      transition: background .2s ease, color .2s ease;
-    }
-
-    .nav-links a:hover {
-      background: var(--surface);
-      color: var(--text-strong);
-    }
-
-    .hero {
-      padding: clamp(42px, 7vw, 74px) 0 clamp(42px, 7vw, 62px);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(320px, .8fr);
-      gap: clamp(30px, 6vw, 72px);
-      align-items: center;
-    }
-
-    .kicker {
-      margin-bottom: 14px;
-      color: var(--accent-strong);
-      font-family: var(--mono);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: .01em;
-    }
-
-    .hero h1 {
-      max-width: 760px;
-      margin-bottom: 18px;
-      font-size: clamp(40px, 5.4vw, 64px);
-      letter-spacing: -0.035em;
-    }
-
-    .lead {
-      max-width: 680px;
-      margin-bottom: 24px;
-      color: var(--muted);
-      font-size: clamp(18px, 2vw, 21px);
-      line-height: 1.55;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .button {
-      display: inline-flex;
-      min-height: 46px;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 0 18px;
-      background: var(--surface);
-      color: var(--text-strong);
-      cursor: pointer;
-      font-weight: 800;
-      white-space: nowrap;
-      transition: transform .2s ease, border-color .2s ease, background .2s ease, color .2s ease;
-    }
-
-    .button:hover {
-      border-color: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    .button.primary {
-      border-color: var(--accent);
-      background: var(--accent);
-      color: var(--accent-ink);
-    }
-
-    .button.primary:hover {
-      background: var(--accent-strong);
-    }
-
-    .hero-proof {
-      display: grid;
-      max-width: 720px;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      overflow: hidden;
-      background: oklch(from var(--surface) l c h / 0.72);
-    }
-
-    .proof-item {
-      min-width: 0;
-      padding: 17px;
-      border-right: 1px solid var(--line-soft);
-    }
-
-    .proof-item:last-child {
-      border-right: 0;
-    }
-
-    .proof-item strong {
-      display: block;
-      margin-bottom: 4px;
-      color: var(--text-strong);
-      font-size: 15px;
-      line-height: 1.3;
-    }
-
-    .proof-item span {
-      display: block;
-      color: var(--muted-2);
-      font-size: 13px;
-      line-height: 1.45;
-    }
-
-    .profile-panel {
-      position: relative;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background:
-        linear-gradient(160deg, oklch(100% 0 0 / 0.06), transparent 36%),
-        var(--surface);
-      overflow: hidden;
-    }
-
-    .mobile-identity {
-      display: none;
-    }
-
-    .profile-panel::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      border-radius: inherit;
-      box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.08);
-    }
-
-    .profile-media {
-      display: grid;
-      grid-template-columns: 120px 1fr;
-      gap: 20px;
-      align-items: center;
-      padding: 24px;
-      border-bottom: 1px solid var(--line-soft);
-    }
-
-    .avatar {
-      width: 120px;
-      height: 120px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      object-fit: cover;
-      object-position: center;
-      filter: saturate(.94) contrast(1.04);
-    }
-
-    .profile-media h2 {
-      margin-bottom: 8px;
-      font-size: 26px;
-    }
-
-    .profile-media p {
-      margin-bottom: 0;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    .profile-facts {
-      display: grid;
-      gap: 0;
-      padding: 8px 24px 24px;
-    }
-
-    .fact {
-      display: grid;
-      grid-template-columns: 120px 1fr;
-      gap: 18px;
-      padding: 14px 0;
-      border-bottom: 1px solid var(--line-soft);
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .fact:last-child {
-      border-bottom: 0;
-    }
-
-    .fact span {
-      color: var(--muted-2);
-    }
-
-    .fact strong {
-      color: var(--text-strong);
-      font-weight: 800;
-      text-align: right;
-    }
-
-    section {
-      padding: clamp(54px, 8vw, 92px) 0;
-    }
-
-    .section-copy {
-      max-width: 720px;
-      margin-bottom: 30px;
-    }
-
-    .section-copy h2 {
-      margin-bottom: 14px;
-      font-size: clamp(30px, 4.5vw, 52px);
-    }
-
-    .section-copy p {
-      margin-bottom: 0;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    .evidence-band {
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 16px;
-      align-items: stretch;
-    }
-
-    .evidence-main,
-    .evidence-list {
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      background: var(--surface);
-    }
-
-    .evidence-main {
-      padding: clamp(24px, 4vw, 38px);
-    }
-
-    .evidence-main h2 {
-      max-width: 760px;
-      margin-bottom: 14px;
-      font-size: clamp(28px, 4vw, 46px);
-    }
-
-    .evidence-main p {
-      max-width: 760px;
-      margin-bottom: 0;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    .evidence-list {
-      display: grid;
-      align-content: center;
-      padding: 10px 24px;
-    }
-
-    .evidence-row {
-      display: grid;
-      grid-template-columns: 118px 1fr;
-      gap: 16px;
-      padding: 16px 0;
-      border-bottom: 1px solid var(--line-soft);
-      color: var(--muted);
-    }
-
-    .evidence-row:last-child {
-      border-bottom: 0;
-    }
-
-    .evidence-row span {
-      color: var(--accent-strong);
-      font-family: var(--mono);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .evidence-row strong {
-      color: var(--text-strong);
-      font-weight: 800;
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .project-card {
-      display: flex;
-      min-height: 100%;
-      flex-direction: column;
-      grid-column: span 3;
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      background: var(--surface);
-      overflow: hidden;
-      transition: transform .2s ease, border-color .2s ease, background .2s ease;
-    }
-
-    .project-card.featured {
-      grid-column: span 4;
-      background:
-        linear-gradient(145deg, var(--accent-soft), transparent 42%),
-        var(--surface);
-    }
-
-    .project-card.compact {
-      grid-column: span 2;
-    }
-
-    .project-card.spotlight {
-      grid-column: 1 / -1;
-    }
-
-    .spotlight-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-      gap: clamp(20px, 3vw, 34px);
-      align-items: center;
-    }
-
-    .spotlight-media {
-      display: grid;
-      gap: 10px;
-    }
-
-    .spotlight-media img,
-    .project-preview {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 12px;
-      border: 1px solid var(--line-soft);
-      object-fit: cover;
-    }
-
-    .spotlight-thumbs {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .project-preview-wrap {
-      margin-bottom: 18px;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--line-soft);
-      max-height: 220px;
-    }
-
-    .project-preview-wrap img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-    }
-
-    @media (max-width: 900px) {
-      .spotlight-layout {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .project-card:hover {
-      border-color: oklch(from var(--accent) l c h / 0.55);
-      transform: translateY(-2px);
-    }
-
-    .project-body {
-      display: flex;
-      flex: 1;
-      flex-direction: column;
-      padding: clamp(22px, 3vw, 30px);
-    }
-
-    .project-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .chip {
-      display: inline-flex;
-      min-height: 27px;
-      align-items: center;
-      border: 1px solid var(--line-soft);
-      border-radius: 999px;
-      padding: 0 9px;
-      background: oklch(from var(--surface-strong) l c h / 0.7);
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .chip.private {
-      border-color: oklch(from var(--accent) l c h / 0.35);
-      background: var(--accent-soft);
-      color: var(--accent-strong);
-    }
-
-    .project-card h3 {
-      margin-bottom: 12px;
-      font-size: clamp(22px, 3vw, 30px);
-    }
-
-    .project-card.compact h3 {
-      font-size: 22px;
-    }
-
-    .project-card p {
-      color: var(--muted);
-    }
-
-    .project-note {
-      margin-top: auto;
-      padding-top: 16px;
-      color: var(--muted-2);
-      font-size: 14px;
-    }
-
-    .project-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 20px;
-    }
-
-    .text-link {
-      color: var(--accent-strong);
-      font-weight: 900;
-      text-decoration: underline;
-      text-decoration-color: oklch(from var(--accent) l c h / 0.35);
-      text-underline-offset: 4px;
-    }
-
-    .text-link:hover {
-      text-decoration-color: var(--accent);
-    }
-
-    .focus-layout {
-      display: grid;
-      grid-template-columns: .8fr 1.2fr;
-      gap: 16px;
-      align-items: start;
-    }
-
-    .focus-intro {
-      position: sticky;
-      top: 100px;
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      padding: clamp(22px, 3vw, 30px);
-      background: var(--surface);
-    }
-
-    .focus-intro h2 {
-      margin-bottom: 14px;
-      font-size: clamp(30px, 4vw, 46px);
-    }
-
-    .focus-intro p {
-      margin-bottom: 0;
-      color: var(--muted);
-    }
-
-    .focus-list {
-      display: grid;
-      gap: 12px;
-    }
-
-    .focus-item {
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 22px;
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      padding: 22px;
-      background: oklch(from var(--surface) l c h / 0.76);
-    }
-
-    .focus-item h3 {
-      margin-bottom: 0;
-      font-size: 19px;
-      line-height: 1.25;
-    }
-
-    .focus-item p {
-      margin-bottom: 0;
-      color: var(--muted);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      align-items: stretch;
-    }
-
-    .about-panel,
-    .github-panel {
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      padding: clamp(24px, 4vw, 38px);
-      background: var(--surface);
-    }
-
-    .about-panel h2,
-    .github-panel h2 {
-      margin-bottom: 16px;
-      font-size: clamp(30px, 4vw, 46px);
-    }
-
-    .about-panel p,
-    .github-panel p {
-      color: var(--muted);
-    }
-
-    .github-panel {
-      background:
-        linear-gradient(145deg, oklch(100% 0 0 / 0.045), transparent 48%),
-        var(--surface);
-    }
-
-    .repo-list {
-      display: grid;
-      gap: 10px;
-      margin-top: 22px;
-    }
-
-    .repo-row {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 16px;
-      align-items: center;
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius-sm);
-      padding: 13px 14px;
-      background: oklch(from var(--bg-soft) l c h / 0.5);
-    }
-
-    .repo-row strong {
-      color: var(--text-strong);
-      font-size: 15px;
-    }
-
-    .repo-row span {
-      color: var(--muted-2);
-      font-family: var(--mono);
-      font-size: 12px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .contact {
-      padding-bottom: clamp(70px, 9vw, 112px);
-    }
-
-    .contact-panel {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 28px;
-      align-items: center;
-      border: 1px solid oklch(from var(--accent) l c h / 0.3);
-      border-radius: var(--radius);
-      padding: clamp(26px, 5vw, 44px);
-      background:
-        radial-gradient(circle at 88% 12%, oklch(from var(--accent) l c h / 0.16), transparent 18rem),
-        var(--surface);
-    }
-
-    .contact-panel h2 {
-      margin-bottom: 12px;
-      font-size: clamp(30px, 4vw, 48px);
-    }
-
-    .contact-panel p {
-      max-width: 740px;
-      margin-bottom: 0;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    .contact-actions {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(210px, 1fr));
-      gap: 10px;
-      margin-top: 24px;
-    }
-
-    .contact-link {
-      display: grid;
-      gap: 2px;
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius-sm);
-      padding: 13px 14px;
-      background: oklch(from var(--bg-soft) l c h / 0.52);
-      transition: border-color .2s ease, background .2s ease, transform .2s ease;
-    }
-
-    .contact-link:hover {
-      border-color: oklch(from var(--accent) l c h / 0.5);
-      background: var(--accent-soft);
-      transform: translateY(-1px);
-    }
-
-    .contact-link span {
-      color: var(--muted-2);
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .contact-link strong {
-      color: var(--text-strong);
-      font-size: 14px;
-      overflow-wrap: anywhere;
-    }
-
-    footer {
-      border-top: 1px solid var(--line-soft);
-      padding: 28px 0 42px;
-      color: var(--muted-2);
-      font-size: 14px;
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .footer-inner a {
-      color: var(--muted);
-      font-weight: 800;
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-      .hero-copy,
-      .profile-panel,
-      .evidence-band,
-      .project-card,
-      .focus-item,
-      .about-panel,
-      .github-panel,
-      .contact-panel {
-        animation: rise-in .65s cubic-bezier(.16, 1, .3, 1) both;
-      }
-
-      .profile-panel {
-        animation-delay: .08s;
-      }
-
-      .project-card:nth-child(2),
-      .focus-item:nth-child(2) {
-        animation-delay: .05s;
-      }
-
-      .project-card:nth-child(3),
-      .focus-item:nth-child(3) {
-        animation-delay: .1s;
-      }
-
-      .project-card:nth-child(4),
-      .focus-item:nth-child(4) {
-        animation-delay: .15s;
-      }
-
-      @keyframes rise-in {
-        from {
-          opacity: 0;
-          transform: translateY(18px);
-        }
-
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .001ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .001ms !important;
-      }
-    }
-
-    @media (max-width: 980px) {
-      .hero-grid,
-      .evidence-band,
-      .focus-layout,
-      .about-grid,
-      .contact-panel {
-        grid-template-columns: 1fr;
-      }
-
-      .focus-intro {
-        position: static;
-      }
-
-      .project-card,
-      .project-card.featured,
-      .project-card.compact {
-        grid-column: span 6;
-      }
-    }
-
-    @media (max-width: 760px) {
-      .container {
-        width: min(100% - 28px, var(--container));
-      }
-
-      .nav-inner {
-        min-height: auto;
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 14px 0;
-      }
-
-      .nav-links {
-        width: 100%;
-        justify-content: flex-start;
-        overflow-x: auto;
-        padding-bottom: 2px;
-      }
-
-      .hero {
-        padding-top: 32px;
-      }
-
-      .hero h1 {
-        font-size: clamp(40px, 13vw, 54px);
-      }
-
-      .mobile-identity {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        margin: 0 0 18px;
-        border: 1px solid var(--line-soft);
-        border-radius: var(--radius);
-        padding: 10px;
-        background: var(--surface);
-      }
-
-      .mobile-identity img {
-        width: 52px;
-        height: 52px;
-        border-radius: var(--radius-sm);
-        object-fit: cover;
-      }
-
-      .mobile-identity span {
-        color: var(--muted);
-        font-size: 13px;
-        font-weight: 700;
-        line-height: 1.35;
-      }
-
-      .hero-proof,
-      .profile-panel {
-        display: none;
-      }
-
-      .hero-proof,
-      .profile-media,
-      .focus-item,
-      .contact-actions {
-        grid-template-columns: 1fr;
-      }
-
-      .proof-item {
-        border-right: 0;
-        border-bottom: 1px solid var(--line-soft);
-      }
-
-      .proof-item:last-child {
-        border-bottom: 0;
-      }
-
-      .avatar {
-        width: 108px;
-        height: 108px;
-      }
-
-      .fact {
-        grid-template-columns: 1fr;
-        gap: 4px;
-      }
-
-      .fact strong {
-        text-align: left;
-      }
-
-      .repo-row,
-      .footer-inner {
-        align-items: flex-start;
-        grid-template-columns: 1fr;
-        flex-direction: column;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">İçeriğe geç</a>
-  <nav class="nav" aria-label="Ana navigasyon">
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip_link">Skip to content</a>
+
+  <nav class="nav" aria-label="Primary navigation" data-i18n-aria="aria_nav">
     <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Zafer Avcı ana sayfa">
+      <a class="brand" href="#top" aria-label="Zafer Avcı home" data-i18n-aria="aria_home">
         <span class="brand-mark" aria-hidden="true">ZA</span>
         <span>Zafer Avcı</span>
       </a>
+
       <div class="nav-links">
-        <a href="#projects">Projeler</a>
-        <a href="#focus">Odak</a>
-        <a href="#about">Hakkında</a>
-        <a href="#github">GitHub</a>
-        <a href="#contact">İletişim</a>
+        <a href="#starter-kit" data-i18n="nav_kit">Starter Kit</a>
+        <a href="#benchmarks" data-i18n="nav_bench">Benchmarks</a>
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="aria_lang">
+          <button type="button" class="lang-btn" data-lang-target="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-target="tr" aria-pressed="false">TR</button>
+        </div>
+        <a class="nav-cta" href="#starter-kit" data-i18n="nav_cta">Starter Kit · $49</a>
       </div>
     </div>
   </nav>
 
   <main id="main">
-    <header class="hero" id="top">
+    <!-- HERO + LIVE 22s SHOWREEL -->
+    <header class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="kicker">Zafer Avcı / software developer</p>
-          <div class="mobile-identity" aria-label="Kısa profil özeti">
-            <img src="assets/profile.jpeg" alt="Zafer Avcı profil fotoğrafı" width="52" height="52">
-            <span>Hatay, Türkiye. GitHub: @zaferavci1. TypeScript, Python, Swift ve C#.</span>
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_eyebrow">Programmatic 3D Video · Full-Stack &amp; AI Systems</span>
+          </p>
+          <h1 data-i18n="hero_h1">Deterministic 3D video pipelines &amp; production AI workflows.</h1>
+          <p class="hero-lead" data-i18n-html="hero_lead">
+            I build code-driven 3D video engines with <strong>Remotion 4, React Three Fiber, Three.js, whisper.cpp &amp; FFmpeg</strong> — alongside human-in-the-loop AI agents and full-stack platforms in <strong>Next.js, TypeScript, Python, FastAPI, LangGraph &amp; SwiftUI</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#starter-kit" data-i18n="hero_cta_kit">Explore Starter Kit — $49</a>
+            <a class="button" href="https://contra.com/zafer_avci_ura492ms" target="_blank" rel="noreferrer" data-i18n="hero_cta_contra">Hire on Contra (0% Fee)</a>
           </div>
-          <h1>Web, mobil ve AI ürünleri geliştiren yazılım geliştirici.</h1>
-          <p class="lead">TypeScript, Python, Swift ve C# ile eğitim, veri, otomasyon ve mobil ürünler geliştiriyorum.</p>
-          <div class="actions">
-            <a class="button primary" href="#projects">Projeleri incele</a>
-            <a class="button" href="https://github.com/zaferavci1" target="_blank" rel="noreferrer">GitHub profili</a>
-          </div>
-          <div class="hero-proof" aria-label="Kısa portfolyo özeti">
-            <div class="proof-item">
-              <strong>Açık kaynak ve özel işler</strong>
-              <span>Açık kaynak ve özel projelerle güncel çalışma alanı.</span>
-            </div>
-            <div class="proof-item">
-              <strong>Ürün odaklı teknoloji seçimi</strong>
-              <span>Next.js, Express, PostgreSQL, Expo, SwiftUI.</span>
-            </div>
-            <div class="proof-item">
-              <strong>AI ve veri çalışmaları</strong>
-              <span>NLP, Streamlit, PyTorch, Transformers.</span>
+
+          <div class="identity-strip">
+            <img class="identity-avatar" src="assets/profile.jpeg" alt="Zafer Avcı" width="48" height="48">
+            <div class="identity-meta">
+              <div class="identity-name">
+                <span>Zafer Avcı</span>
+                <span class="identity-loc" data-i18n="hero_loc">Turkey · Remote Worldwide</span>
+              </div>
+              <div class="identity-links">
+                <a href="https://github.com/zaferavci1" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://dev.to/zaferavci1" target="_blank" rel="noreferrer">Dev.to</a>
+                <a href="https://www.linkedin.com/in/zaferavci/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="mailto:zaferavci89@gmail.com">zaferavci89@gmail.com</a>
+              </div>
             </div>
           </div>
         </div>
 
-        <aside class="profile-panel" aria-label="Profil özeti">
-          <div class="profile-media">
-            <img class="avatar" src="assets/profile.jpeg" alt="Zafer Avcı profil fotoğrafı" width="120" height="120">
-            <div>
-              <h2>Ürün odaklı yazılım geliştirici</h2>
-              <p>Projeleri eğitim yönetimi, veri çıkarımı, mobil deneyimler ve iş akışı otomasyonu etrafında şekilleniyor.</p>
+        <div class="showreel-stage">
+          <div class="video-shell">
+            <div class="video-topbar">
+              <div class="video-topbar-left">
+                <span class="live-pill" data-i18n="reel_topbar_badge">100% CODE-RENDERED</span>
+                <span data-i18n="reel_topbar_file">remotion-showreel.mp4 · 22s · 1280×720</span>
+              </div>
+            </div>
+
+            <div class="video-viewport" id="showreel-viewport" role="button" tabindex="0" aria-label="Expand 3D Remotion showreel in cinema view" data-i18n-aria="aria_showreel_expand">
+              <video
+                id="showreel-video"
+                src="assets/remotion-showreel.mp4"
+                poster="assets/remotion-showreel-poster.webp"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                width="1280"
+                height="720"
+              ></video>
+              <span class="viewport-hint" data-i18n="reel_click_hint">Click for cinema view</span>
+            </div>
+
+            <div class="video-controls">
+              <button type="button" class="v-btn" id="showreel-toggle" data-i18n="reel_btn_pause">Pause</button>
+              <div
+                class="v-progress"
+                id="showreel-progress"
+                role="slider"
+                tabindex="0"
+                aria-label="Seek showreel playback"
+                data-i18n-aria="aria_showreel_seek"
+                aria-valuemin="0"
+                aria-valuemax="22"
+                aria-valuenow="0"
+              >
+                <div class="v-progress-bar" id="showreel-progress-bar"></div>
+              </div>
+              <span class="v-time" id="showreel-time">0:00 / 0:22</span>
+              <button type="button" class="v-btn" id="showreel-expand" data-i18n="reel_btn_expand">Expand</button>
             </div>
           </div>
-          <div class="profile-facts">
-            <div class="fact">
-              <span>Konum</span>
-              <strong>Hatay, Türkiye</strong>
+
+          <div class="metric-rail" aria-label="Verified engineering highlights" data-i18n-aria="aria_metrics">
+            <div class="metric-cell">
+              <strong data-i18n="reel_metric_1_val">67 ms/frame</strong>
+              <span data-i18n="reel_metric_1_lbl">Ubuntu Linux Vulkan/EGL (2GB GPU)</span>
             </div>
-            <div class="fact">
-              <span>GitHub</span>
-              <strong>@zaferavci1</strong>
+            <div class="metric-cell">
+              <strong data-i18n="reel_metric_2_val">11.2× faster</strong>
+              <span data-i18n="reel_metric_2_lbl">vs Swangle CPU software WebGL</span>
             </div>
-            <div class="fact">
-              <span>Ana diller</span>
-              <strong>TypeScript, Python, Swift, C#</strong>
-            </div>
-            <div class="fact">
-              <span>Çalışma alanı</span>
-              <strong>Web, mobil, AI, veri, otomasyon</strong>
+            <div class="metric-cell">
+              <strong data-i18n="reel_metric_3_val">JSON → MP4</strong>
+              <span data-i18n="reel_metric_3_lbl">Deterministic 3D + .SRT + cover PNG</span>
             </div>
           </div>
-        </aside>
+        </div>
       </div>
     </header>
 
-    <section aria-labelledby="evidence-title">
-      <div class="container evidence-band">
-        <div class="evidence-main">
-          <h2 id="evidence-title">Farklı problem alanlarında ürün geliştirme pratiği.</h2>
-          <p>Eğitim platformlarından NLP analiz araçlarına, iOS uygulamalarından pekiştirmeli öğrenme denemelerine uzanan bir proje arşivi.</p>
+    <!-- SECTION 1: FLAGSHIP DIGITAL PRODUCT (POLAR.SH) + 9:16 REELS -->
+    <section class="section" id="starter-kit" aria-labelledby="kit-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="kit_eyebrow">Flagship Digital Product</p>
+            <h2 id="kit-title" data-i18n="kit_section_h2">Remotion 4 + Three.js + whisper.cpp Linux Reels Starter Kit</h2>
+            <p data-i18n="kit_section_lead">
+              A deterministic React + TypeScript + Remotion 4 + Three.js + whisper.cpp developer boilerplate (.zip) built for headless Linux (Vulkan/EGL or Swangle) and macOS.
+            </p>
+          </div>
         </div>
-        <div class="evidence-list" aria-label="Proje alanları">
-          <div class="evidence-row">
-            <span>Web</span>
-            <strong>Admin panelleri, API'ler ve platform mimarisi</strong>
+
+        <div class="product-panel">
+          <div class="product-copy">
+            <div class="chip-row">
+              <span class="chip accent" data-i18n="kit_chip_type">Developer Boilerplate (.zip)</span>
+              <span class="chip">Remotion 4</span>
+              <span class="chip">Three.js</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">whisper.cpp</span>
+              <span class="chip">FFmpeg</span>
+            </div>
+
+            <h3 data-i18n="kit_h3">Compile structured JSON scripts into frame-accurate 1080×1920 Reels &amp; 16:9 videos.</h3>
+            <p class="product-desc" data-i18n="kit_desc">
+              Zero manual timeline editing and zero fragile browser hacks. Drop in a typed JSON script, run one CLI command, and output deterministic 3D scenes, loudness-normalized narration, word-synced captions, .srt files, and cover thumbnails.
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span data-i18n="kit_f1">React Three Fiber scenes with automatic camera framing &amp; frame-locked useCurrentFrame() animation</span>
+              </li>
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span data-i18n="kit_f2">Two-pass FFmpeg -16 LUFS broadcast loudness normalization &amp; audio ducking</span>
+              </li>
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span data-i18n="kit_f3">Local whisper.cpp + Needleman-Wunsch alignment for word-level caption timing &amp; .srt export</span>
+              </li>
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span data-i18n="kit_f4">Verified headless Linux (Vulkan/EGL + Swangle fallback) &amp; macOS CLI scripts + 1:1 / 9:16 cover export</span>
+              </li>
+            </ul>
+
+            <div class="price-box">
+              <div class="price-tag">
+                <strong>$49</strong>
+                <span data-i18n="kit_price_note">One-time purchase · Full TypeScript source (.zip)</span>
+              </div>
+              <a
+                class="button primary"
+                href="https://buy.polar.sh/polar_cl_MVghlNCnZ4YaAe7kCNXcRxjFLNHQSLiUWWrq80hxQim"
+                data-polar-checkout
+                data-polar-checkout-theme="dark"
+                data-i18n="kit_buy_cta"
+              >Buy Starter Kit — $49</a>
+              <a
+                class="text-link"
+                href="https://dev.to/zaferavci1/benchmarking-remotion-4-threejs-headless-rendering-ubuntu-linux-vulkanegl-vs-apple-m3-2g8"
+                target="_blank"
+                rel="noreferrer"
+                data-i18n="kit_bench_link"
+              >Read Linux vs M3 Benchmark →</a>
+            </div>
           </div>
-          <div class="evidence-row">
-            <span>AI</span>
-            <strong>NLP, veri çıkarımı ve model tabanlı denemeler</strong>
+
+          <div class="media-gallery">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-gallery="starter-kit"
+              data-lightbox-src="assets/remotion-kit-cover.webp"
+              data-caption-key="cap_kit_cover"
+            >
+              <img
+                src="assets/remotion-kit-cover.webp"
+                alt="Remotion 4 + Three.js Linux Reels Starter Kit overview"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+              <span class="gallery-badge" data-i18n="kit_zoom_hint">Click to inspect</span>
+            </button>
+
+            <div class="media-thumbs-3">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery="starter-kit"
+                data-lightbox-src="assets/remotion-kit-architecture.webp"
+                data-caption-key="cap_kit_arch"
+              >
+                <img
+                  src="assets/remotion-kit-architecture.webp"
+                  alt="End-to-end JSON to MP4 pipeline architecture"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                >
+              </button>
+
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery="starter-kit"
+                data-lightbox-src="assets/remotion-kit-outputs.webp"
+                data-caption-key="cap_kit_outputs"
+              >
+                <img
+                  src="assets/remotion-kit-outputs.webp"
+                  alt="Four programmatic 3D video styles built in code"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                >
+              </button>
+
+              <button
+                type="button"
+                class="gallery-trigger portrait-crop"
+                data-gallery="starter-kit"
+                data-lightbox-src="assets/remotion-demo-launch-cover.webp"
+                data-caption-key="cap_kit_demo"
+              >
+                <img
+                  src="assets/remotion-demo-launch-cover.webp"
+                  alt="3D demo launch cover rendered with Remotion and Three.js"
+                  width="900"
+                  height="1600"
+                  loading="lazy"
+                >
+              </button>
+            </div>
           </div>
-          <div class="evidence-row">
-            <span>Mobil</span>
-            <strong>SwiftUI, Expo ve kullanıcı akışı odaklı uygulamalar</strong>
+        </div>
+
+        <!-- LIVE 9:16 3D REELS SAMPLE STRIP -->
+        <div class="reels-block">
+          <div class="reels-head">
+            <h3 data-i18n="reels_title">Live 9:16 Programmatic 3D Outputs</h3>
+            <p data-i18n="reels_hint">Hover to preview · Click to watch full-size</p>
+          </div>
+
+          <div class="reels-grid">
+            <article
+              class="reel-card"
+              data-video-src="assets/clip-satranc.mp4"
+              data-video-poster="assets/clip-satranc.webp"
+              data-caption-key="clip_1_title"
+            >
+              <button type="button" class="reel-preview" aria-label="Play Chess Engine Search Tree 9:16 clip" data-i18n-aria="aria_clip_1">
+                <video
+                  src="assets/clip-satranc.mp4"
+                  poster="assets/clip-satranc.webp"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  width="380"
+                  height="676"
+                ></video>
+                <span class="reel-play-pill" data-i18n="clip_pill_hover">9:16 · Preview</span>
+              </button>
+              <div class="reel-meta">
+                <strong data-i18n="clip_1_title">Chess Engine Search Tree</strong>
+                <span data-i18n="clip_1_desc">Procedural 3D tree expansion &amp; kinetic typography driven by JSON.</span>
+              </div>
+            </article>
+
+            <article
+              class="reel-card"
+              data-video-src="assets/clip-ofsayt.mp4"
+              data-video-poster="assets/clip-ofsayt.webp"
+              data-caption-key="clip_2_title"
+            >
+              <button type="button" class="reel-preview" aria-label="Play Offside Multi-Camera 3D 9:16 clip" data-i18n-aria="aria_clip_2">
+                <video
+                  src="assets/clip-ofsayt.mp4"
+                  poster="assets/clip-ofsayt.webp"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  width="380"
+                  height="676"
+                ></video>
+                <span class="reel-play-pill" data-i18n="clip_pill_hover">9:16 · Preview</span>
+              </button>
+              <div class="reel-meta">
+                <strong data-i18n="clip_2_title">Offside Multi-Camera 3D</strong>
+                <span data-i18n="clip_2_desc">12-camera orbital tracking ring &amp; 29-point pose model in React Three Fiber.</span>
+              </div>
+            </article>
+
+            <article
+              class="reel-card"
+              data-video-src="assets/clip-vektor.mp4"
+              data-video-poster="assets/clip-vektor.webp"
+              data-caption-key="clip_3_title"
+            >
+              <button type="button" class="reel-preview" aria-label="Play Vector Search Space 9:16 clip" data-i18n-aria="aria_clip_3">
+                <video
+                  src="assets/clip-vektor.mp4"
+                  poster="assets/clip-vektor.webp"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  width="380"
+                  height="676"
+                ></video>
+                <span class="reel-play-pill" data-i18n="clip_pill_hover">9:16 · Preview</span>
+              </button>
+              <div class="reel-meta">
+                <strong data-i18n="clip_3_title">Vector Search Space (HNSW)</strong>
+                <span data-i18n="clip_3_desc">3D geometric highway &amp; neighborhood traversal explainer.</span>
+              </div>
+            </article>
+
+            <article
+              class="reel-card"
+              data-video-src="assets/clip-bistro.mp4"
+              data-video-poster="assets/clip-bistro.webp"
+              data-caption-key="clip_4_title"
+            >
+              <button type="button" class="reel-preview" aria-label="Play Automated Brand Reel 9:16 clip" data-i18n-aria="aria_clip_4">
+                <video
+                  src="assets/clip-bistro.mp4"
+                  poster="assets/clip-bistro.webp"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  width="326"
+                  height="580"
+                ></video>
+                <span class="reel-play-pill" data-i18n="clip_pill_hover">9:16 · Preview</span>
+              </button>
+              <div class="reel-meta">
+                <strong data-i18n="clip_4_title">Automated Brand Reel</strong>
+                <span data-i18n="clip_4_desc">Hybrid footage, syntax-highlighted code cards &amp; timed captions.</span>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="projects" aria-labelledby="projects-title">
+    <!-- SECTION 2: TECHNICAL PROOF / BENCHMARK -->
+    <section class="section" id="benchmarks" aria-labelledby="bench-title">
       <div class="container">
-        <div class="section-copy">
-          <h2 id="projects-title">Öne çıkan işler</h2>
-          <p>Seçili projeler; çözdüğü problem, teknik kapsamı ve ürün tarafındaki karşılığıyla özetlendi.</p>
+        <div class="bench-panel">
+          <div class="bench-copy">
+            <p class="eyebrow" data-i18n="bench_eyebrow">Verified Engineering Benchmark</p>
+            <h2 id="bench-title" data-i18n="bench_h2">Real headless Three.js rendering numbers on Linux vs Apple M3.</h2>
+            <p data-i18n="bench_p">
+              Before shipping the Linux Reels Starter Kit, I benchmarked the exact same Remotion 4 + Three.js 3D composition across headless Ubuntu Linux (entry-level 2GB NVIDIA MX130 via Vulkan/EGL vs CPU Swangle) and Apple M3 Silicon. Proper GPU/EGL setup turns a 23-minute Linux render into 1m 46s.
+            </p>
+            <a
+              class="button"
+              href="https://dev.to/zaferavci1/benchmarking-remotion-4-threejs-headless-rendering-ubuntu-linux-vulkanegl-vs-apple-m3-2g8"
+              target="_blank"
+              rel="noreferrer"
+              data-i18n="bench_cta"
+            >Read full benchmark on Dev.to</a>
+          </div>
+
+          <div class="bench-bars" aria-label="Headless render time comparison" data-i18n-aria="aria_bench">
+            <div class="bench-row ref">
+              <div class="bench-row-top">
+                <span class="bench-name" data-i18n="bench_r1_name">Apple M3 (macOS · Metal)</span>
+                <span class="bench-stat" data-i18n="bench_r1_stat">37s total</span>
+              </div>
+              <div class="bench-track" aria-hidden="true">
+                <div class="bench-fill" style="width: 3%;"></div>
+              </div>
+              <div class="bench-sub" data-i18n="bench_r1_sub">Reference Apple Silicon workstation baseline</div>
+            </div>
+
+            <div class="bench-row highlight">
+              <div class="bench-row-top">
+                <span class="bench-name" data-i18n="bench_r2_name">Ubuntu Linux · MX130 2GB (Vulkan/EGL)</span>
+                <span class="bench-stat" data-i18n="bench_r2_stat">67 ms/frame · 1m 46s</span>
+              </div>
+              <div class="bench-track" aria-hidden="true">
+                <div class="bench-fill" style="width: 8%;"></div>
+              </div>
+              <div class="bench-sub" data-i18n="bench_r2_sub">11.2× faster than Swangle on an entry-level 2GB laptop GPU</div>
+            </div>
+
+            <div class="bench-row slow">
+              <div class="bench-row-top">
+                <span class="bench-name" data-i18n="bench_r3_name">Ubuntu Linux · Swangle (CPU WebGL)</span>
+                <span class="bench-stat" data-i18n="bench_r3_stat">750 ms/frame · 22m 50s</span>
+              </div>
+              <div class="bench-track" aria-hidden="true">
+                <div class="bench-fill" style="width: 100%;"></div>
+              </div>
+              <div class="bench-sub" data-i18n="bench_r3_sub">Software rasterizer fallback without GPU acceleration</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SELECTED WORK (AI AGENTS + CAT NAME STUDIO + REPOS) -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="work_eyebrow">Selected Systems &amp; Architecture</p>
+            <h2 id="work-title" data-i18n="work_h2">Shipped engineering work — real screens, real architecture.</h2>
+            <p data-i18n="work_lead">
+              From human-in-the-loop ERP automation and B2B platforms to native SwiftUI apps and open-source ML tools. Client names omitted for confidentiality.
+            </p>
+          </div>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card featured spotlight">
-            <div class="project-body spotlight-layout">
+        <div class="showcase-stack">
+          <!-- SHOWCASE A: HUMAN-IN-THE-LOOP AI AGENTS & B2B WEB PLATFORMS -->
+          <article class="showcase-card">
+            <div class="showcase-top">
               <div>
-                <div class="project-meta">
-                  <span class="chip">Starter Kit · $49</span>
-                  <span class="chip">Remotion 4</span>
-                  <span class="chip">Three.js</span>
-                  <span class="chip">TypeScript</span>
-                  <span class="chip">whisper.cpp</span>
+                <div class="chip-row">
+                  <span class="chip accent" data-i18n="ai_chip_1">Production Architecture</span>
+                  <span class="chip">Python</span>
+                  <span class="chip">LangGraph</span>
+                  <span class="chip">FastAPI</span>
+                  <span class="chip">Next.js</span>
+                  <span class="chip">SQL</span>
                 </div>
-                <h3>Remotion 4 + Three.js Linux Reels Starter Kit</h3>
-                <p>JSON senaryolarından tek CLI komutuyla 1080×1920 dikey Reels/Shorts ve 16:9 video üreten deterministik 3D video motoru şablonu. Headless Linux (Vulkan/Swangle) ve macOS uyumlu.</p>
-                <p class="project-note">React Three Fiber otomatik kamera çerçeveleme, iki geçişli FFmpeg -16 LUFS ses normalizasyonu, Needleman-Wunsch whisper.cpp kelime bazlı altyazı hizalama, .srt ve 1:1 kapak üretimi içerir.</p>
-                <div class="project-links" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;">
-                  <a class="button primary" href="https://buy.polar.sh/polar_cl_MVghlNCnZ4YaAe7kCNXcRxjFLNHQSLiUWWrq80hxQim" data-polar-checkout data-polar-checkout-theme="dark">Starter Kit Satın Al ($49)</a>
-                  <a class="text-link" href="https://dev.to/zaferavci1/benchmarking-remotion-4-threejs-headless-rendering-ubuntu-linux-vulkanegl-vs-apple-m3-2g8" target="_blank" rel="noreferrer">Linux vs M3 Benchmark (Dev.to)</a>
-                </div>
+                <h3 data-i18n="ai_h3">Human-in-the-Loop AI Workflow Agents &amp; B2B Web Platforms</h3>
+                <p data-i18n="ai_desc">
+                  Reliable business automation where LLMs parse unstructured emails and PDFs, deterministic Python/SQL verification guards the database, and operators approve flagged rows in one click inside Next.js.
+                </p>
               </div>
-              <div class="spotlight-media">
-                <img src="assets/remotion-kit-cover.webp" alt="Remotion 4 + Three.js Linux Reels Starter Kit önizleme" width="1200" height="900" loading="lazy">
-                <div class="spotlight-thumbs">
-                  <img src="assets/remotion-kit-architecture.webp" alt="Programatik video üretim hattı mimarisi" width="1200" height="900" loading="lazy">
-                  <img src="assets/remotion-kit-outputs.webp" alt="Remotion 3D Reels çıktı örnekleri" width="1200" height="900" loading="lazy">
-                </div>
+
+              <div class="showcase-bullets">
+                <div data-i18n-html="ai_b1"><strong>Email-to-ERP Order Agent:</strong> LangGraph + Pydantic extraction validated against live SQL Server tables with human review queue.</div>
+                <div data-i18n-html="ai_b2"><strong>7-Language B2B Catalog &amp; RTL:</strong> Legacy PHP rebuilt into Next.js + TypeScript with cross-reference search &amp; Arabic RTL.</div>
+                <div data-i18n-html="ai_b3"><strong>European Quoting &amp; Swiss QR-Bill App:</strong> Next.js + Prisma + PostgreSQL with automated German PDF &amp; QR-bill generation.</div>
+                <div data-i18n-html="ai_b4"><strong>Edge AI Proxy &amp; Admin Dashboards:</strong> Cloudflare Workers + Durable Objects atomic quotas &amp; HMAC-SHA256 signing.</div>
               </div>
+            </div>
+
+            <div class="ai-gallery-grid">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery="ai-agents"
+                data-lightbox-src="assets/ai-agent-cover.webp"
+                data-caption-key="cap_ai_cover"
+              >
+                <img
+                  src="assets/ai-agent-cover.webp"
+                  alt="AI workflow agents and operator review queue UI"
+                  width="1500"
+                  height="1125"
+                  loading="lazy"
+                >
+                <span class="gallery-badge" data-i18n="kit_zoom_hint">Click to inspect</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery="ai-agents"
+                data-lightbox-src="assets/ai-agent-architecture.webp"
+                data-caption-key="cap_ai_arch"
+              >
+                <img
+                  src="assets/ai-agent-architecture.webp"
+                  alt="5-stage Human-in-the-Loop automation architecture diagram"
+                  width="1500"
+                  height="1125"
+                  loading="lazy"
+                >
+              </button>
+
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery="ai-agents"
+                data-lightbox-src="assets/ai-agent-use-cases.webp"
+                data-caption-key="cap_ai_cases"
+              >
+                <img
+                  src="assets/ai-agent-use-cases.webp"
+                  alt="Shipped production AI and B2B platform systems overview"
+                  width="1500"
+                  height="1125"
+                  loading="lazy"
+                >
+              </button>
             </div>
           </article>
 
-          <article class="project-card featured">
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="chip private">Özel repo</span>
+          <!-- SHOWCASE B: CAT NAME STUDIO v3.0 iOS -->
+          <article class="showcase-card">
+            <div class="showcase-top">
+              <div>
+                <div class="chip-row">
+                  <span class="chip accent" data-i18n="ios_chip_1">Native iOS · v3.0</span>
+                  <span class="chip">SwiftUI</span>
+                  <span class="chip">SwiftData</span>
+                  <span class="chip">StoreKit 2</span>
+                  <span class="chip">Apple Vision</span>
+                  <span class="chip">Cloudflare Workers</span>
+                </div>
+                <h3 data-i18n="ios_h3">Cat Name Studio (iOS)</h3>
+                <p data-i18n="ios_desc">
+                  Native SwiftUI + SwiftData iOS app in 8 languages featuring photo-based cat name discovery, local-first cat profiles, weekly community contests, vaccination/health tracking, and reminders.
+                </p>
+              </div>
+
+              <div class="showcase-bullets">
+                <div data-i18n-html="ios_b1"><strong>On-Device Validation:</strong> Apple Vision framework verifies cat photos locally before hitting the API.</div>
+                <div data-i18n-html="ios_b2"><strong>Monetization &amp; Storage:</strong> Native StoreKit 2 in-app purchases paired with local-first SwiftData persistence.</div>
+                <div data-i18n-html="ios_b3"><strong>Edge Security:</strong> HMAC-SHA256 signed Cloudflare Worker gateway with atomic per-device rate limits.</div>
+              </div>
+            </div>
+
+            <div class="ios-gallery" aria-label="Cat Name Studio iOS screenshots" data-i18n-aria="aria_ios_gallery">
+              <button
+                type="button"
+                class="ios-shot"
+                data-gallery="cat-studio"
+                data-lightbox-src="assets/cat-studio-1.webp"
+                data-caption-key="cap_ios_1"
+              >
+                <img src="assets/cat-studio-1.webp" alt="Cat Name Studio discover screen" width="760" height="1644" loading="lazy">
+              </button>
+
+              <button
+                type="button"
+                class="ios-shot"
+                data-gallery="cat-studio"
+                data-lightbox-src="assets/cat-studio-2.webp"
+                data-caption-key="cap_ios_2"
+              >
+                <img src="assets/cat-studio-2.webp" alt="Cat Name Studio saved favorites screen" width="760" height="1644" loading="lazy">
+              </button>
+
+              <button
+                type="button"
+                class="ios-shot"
+                data-gallery="cat-studio"
+                data-lightbox-src="assets/cat-studio-3.webp"
+                data-caption-key="cap_ios_3"
+              >
+                <img src="assets/cat-studio-3.webp" alt="Cat Name Studio weekly contest screen" width="760" height="1644" loading="lazy">
+              </button>
+
+              <button
+                type="button"
+                class="ios-shot"
+                data-gallery="cat-studio"
+                data-lightbox-src="assets/cat-studio-4.webp"
+                data-caption-key="cap_ios_4"
+              >
+                <img src="assets/cat-studio-4.webp" alt="Cat Name Studio cat profiles screen" width="760" height="1644" loading="lazy">
+              </button>
+            </div>
+          </article>
+
+          <!-- SHOWCASE C: VERIFIED REPOS & FULL-STACK PLATFORMS -->
+          <div class="repos-grid">
+            <article class="repo-card">
+              <div class="chip-row">
+                <span class="chip accent" data-i18n="repo_private">Private repo</span>
                 <span class="chip">Next.js 15</span>
                 <span class="chip">Express</span>
                 <span class="chip">PostgreSQL</span>
                 <span class="chip">Expo</span>
               </div>
-              <h3>Dershane Takip Platformu</h3>
-              <p>Türk eğitim kurumları için LGS/YKS odaklı öğrenci takibi, sınav analitiği, soru havuzu, etüt randevuları, bildirimler ve oyunlaştırma modülleri içeren monorepo platform.</p>
-              <p class="project-note">Backend, admin panel ve mobil uygulama aynı ürün akışında düşünülmüş: Express API, Prisma, PostgreSQL, Next.js ve Expo.</p>
-              <div class="project-links">
-                <a class="text-link" href="https://dershane-takip-platformu-admin.vercel.app" target="_blank" rel="noreferrer">Canlı demo</a>
+              <h3 data-i18n="r1_title">Education Management Platform (Monorepo)</h3>
+              <p data-i18n="r1_desc">
+                Full-stack monorepo for exam-prep institutions featuring student analytics, question bank, tutoring scheduling, notifications, and gamification modules.
+              </p>
+              <p class="repo-detail" data-i18n="r1_detail">
+                Express API, Prisma, PostgreSQL, Next.js 15 admin panel, and Expo mobile app unified in one product architecture.
+              </p>
+              <div class="repo-footer">
+                <a class="text-link" href="https://dershane-takip-platformu-admin.vercel.app" target="_blank" rel="noreferrer" data-i18n="r1_link">Open live demo →</a>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card">
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="chip">Açık repo</span>
+            <article class="repo-card">
+              <div class="chip-row">
+                <span class="chip" data-i18n="repo_public">Public repo</span>
                 <span class="chip">Python</span>
-                <span class="chip">Streamlit</span>
                 <span class="chip">PyTorch</span>
+                <span class="chip">Transformers</span>
+                <span class="chip">Streamlit</span>
               </div>
-              <h3>TurkishPetitionInsights</h3>
-              <p>Türkçe dilekçe PDF'lerinden isim, tarih, adres, kurum, talep, konu ve ton gibi yapılandırılmış bilgileri çıkaran NLP tabanlı analiz uygulaması.</p>
-              <p class="project-note">Modüler extractor sınıfları, RegEx, dateparser, Hugging Face Transformers, PyTorch ve Streamlit arayüzü kullanıyor.</p>
-              <div class="project-links">
-                <a class="text-link" href="https://github.com/zaferavci1/TurkishPetitionInsights" target="_blank" rel="noreferrer">GitHub</a>
+              <h3 data-i18n="r2_title">TurkishPetitionInsights</h3>
+              <p data-i18n="r2_desc">
+                NLP document analysis app extracting structured entities—names, dates, addresses, institutions, requests, topics, and tone—from Turkish petition PDFs.
+              </p>
+              <p class="repo-detail" data-i18n="r2_detail">
+                Modular extractor pipeline combining RegEx, dateparser, Hugging Face Transformers, PyTorch, and a Streamlit UI.
+              </p>
+              <div class="repo-footer">
+                <a class="text-link" href="https://github.com/zaferavci1/TurkishPetitionInsights" target="_blank" rel="noreferrer" data-i18n="r2_link">View on GitHub →</a>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card compact">
-            <div class="project-body">
-              <div class="project-preview-wrap">
-                <img src="assets/cat-name-studio.webp" alt="Cat Name Studio v3 iOS ekran görüntüsü" width="720" height="1558" loading="lazy">
-              </div>
-              <div class="project-meta">
-                <span class="chip private">Özel repo</span>
-                <span class="chip">SwiftUI</span>
-                <span class="chip">SwiftData</span>
-                <span class="chip">StoreKit 2</span>
-              </div>
-              <h3>Cat Name Studio (v3.0)</h3>
-              <p>8 dilde kedi fotoğrafından isim önerileri, yerel öncelikli kedi profilleri, aşı/sağlık kayıtları ve hatırlatıcılar içeren native iOS uygulaması.</p>
-              <p class="project-note">Apple Vision cihaz içi doğrulama, SwiftData, StoreKit 2 ve HMAC imzalı Cloudflare Worker proxy mimarisi.</p>
-            </div>
-          </article>
-
-          <article class="project-card compact">
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="chip">Açık repo</span>
-                <span class="chip">Swift</span>
-                <span class="chip">iOS</span>
-              </div>
-              <h3>Spotify Taşıyıcı</h3>
-              <p>Spotify beğenilen şarkılarını Apple Music tarafında arayıp eşleştiren, yeni playlist oluşturan SwiftUI iOS uygulaması.</p>
-              <p class="project-note">TransferManager, Spotify API yöneticisi, Apple Music API yöneticisi ve yerel aktarım durumu yapısı içeriyor.</p>
-              <div class="project-links">
-                <a class="text-link" href="https://github.com/zaferavci1/SpotifyTasiyici" target="_blank" rel="noreferrer">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="chip">Açık repo</span>
+            <article class="repo-card">
+              <div class="chip-row">
+                <span class="chip" data-i18n="repo_public">Public repo</span>
                 <span class="chip">C++</span>
                 <span class="chip">Python</span>
                 <span class="chip">PyTorch</span>
+                <span class="chip">DQN</span>
               </div>
-              <h3>ChessAgent</h3>
-              <p>Satranç pozisyonlarını 16 katmanlı bitboard temsiliyle işleyen, DQN ve Q-learning yaklaşımıyla eğitilen pekiştirmeli öğrenme ajanı.</p>
-              <p class="project-note">Stockfish rehberli ödül mekanizması, deneyim tekrarı ve mat problemleri için model kullanımını bir araya getiriyor.</p>
-              <div class="project-links">
-                <a class="text-link" href="https://github.com/zaferavci1/ChessAgent" target="_blank" rel="noreferrer">GitHub</a>
+              <h3 data-i18n="r3_title">ChessAgent</h3>
+              <p data-i18n="r3_desc">
+                Reinforcement learning chess agent encoding board states as 16-plane bitboards and training via DQN and Q-learning.
+              </p>
+              <p class="repo-detail" data-i18n="r3_detail">
+                Combines Stockfish-guided reward shaping, experience replay buffers, and tactical mate evaluation in C++ and Python.
+              </p>
+              <div class="repo-footer">
+                <a class="text-link" href="https://github.com/zaferavci1/ChessAgent" target="_blank" rel="noreferrer" data-i18n="r3_link">View on GitHub →</a>
               </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+            </article>
 
-    <section id="focus" aria-labelledby="focus-title">
-      <div class="container focus-layout">
-        <div class="focus-intro">
-          <h2 id="focus-title">Çalışma alanları</h2>
-          <p>Web platformları, AI/veri işleri, mobil uygulamalar ve otomasyon araçları aynı portfolyo içinde birleşiyor.</p>
-        </div>
-        <div class="focus-list">
-          <article class="focus-item">
-            <h3>Full-stack ürün platformları</h3>
-            <p>Next.js, Express, Prisma, PostgreSQL, JWT, Zod, TanStack Query ve rol tabanlı yetkilendirme ile web platformları.</p>
-          </article>
-          <article class="focus-item">
-            <h3>AI, NLP ve veri çıkarımı</h3>
-            <p>PDF metin çıkarımı, kurallı extractor yapıları, PyTorch, Transformers, Streamlit ve görselleştirme işleri.</p>
-          </article>
-          <article class="focus-item">
-            <h3>Mobil uygulama geliştirme</h3>
-            <p>SwiftUI, StoreKit 2, Firebase servisleri, Expo, React Native, güvenli depolama ve mobil kimlik doğrulama akışları.</p>
-          </article>
-          <article class="focus-item">
-            <h3>İş akışı ve otomasyon</h3>
-            <p>Eğitim yönetimi, kampanya ajanları, finans panelleri, kullanıcı takibi ve özel operasyon yazılımları.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <article class="about-panel">
-          <h2 id="about-title">Hakkında</h2>
-          <p>Zafer, farklı problem türlerine göre doğru stack seçmeye ve ürünü yalnızca arayüzden ibaret görmemeye odaklanıyor. Eğitim platformunda backend, admin panel ve mobil katman birlikte ele alınmış. NLP tarafında metin çıkarımı ve anlamsal analiz ayrıştırılmış. iOS projelerinde SwiftUI, Firebase ve StoreKit gibi ürünleşmeye yakın parçalar bulunuyor.</p>
-          <p>Çalışmalarında öne çıkan ortak çizgi; problemi anlamak, uygun teknolojiyi seçmek ve fikri çalışan bir ürüne yaklaştırmak.</p>
-        </article>
-
-        <article class="github-panel" id="github">
-          <h2>GitHub profili</h2>
-          <p>Açık kaynak projelerde koda doğrudan erişilebilir. Özel projelerde ise kapsam, teknoloji seçimi ve ürün yapısı açıkça özetlenir.</p>
-          <div class="repo-list" aria-label="Öne çıkan repo listesi">
-            <div class="repo-row">
-              <strong>TurkishPetitionInsights</strong>
-              <span>Python / açık</span>
-            </div>
-            <div class="repo-row">
-              <strong>ChessAgent</strong>
-              <span>C++ / açık</span>
-            </div>
-            <div class="repo-row">
-              <strong>SpotifyTasiyici</strong>
-              <span>Swift / açık</span>
-            </div>
-            <div class="repo-row">
-              <strong>dershane-takip-platformu</strong>
-              <span>TypeScript / özel</span>
-            </div>
+            <article class="repo-card">
+              <div class="chip-row">
+                <span class="chip" data-i18n="repo_public">Public repo</span>
+                <span class="chip">Swift</span>
+                <span class="chip">SwiftUI</span>
+                <span class="chip">iOS</span>
+              </div>
+              <h3 data-i18n="r4_title">Spotify Taşıyıcı (iOS)</h3>
+              <p data-i18n="r4_desc">
+                SwiftUI iOS utility that reads liked Spotify tracks, matches them against the Apple Music catalog, and builds synced playlists automatically.
+              </p>
+              <p class="repo-detail" data-i18n="r4_detail">
+                Dedicated TransferManager, Spotify &amp; Apple Music API clients, and persistent local transfer state.
+              </p>
+              <div class="repo-footer">
+                <a class="text-link" href="https://github.com/zaferavci1/SpotifyTasiyici" target="_blank" rel="noreferrer" data-i18n="r4_link">View on GitHub →</a>
+              </div>
+            </article>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
+    <!-- SECTION 4: SERVICES & CONTRA (0% COMMISSION) -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="srv_eyebrow">Available for Contract &amp; Product Builds</p>
+            <h2 id="services-title" data-i18n="srv_h2">Work with me directly — 0% platform commission on Contra.</h2>
+            <p data-i18n="srv_lead">
+              Need a custom programmatic video pipeline or a production AI/Next.js system shipped cleanly in TypeScript and Python? Hire directly with zero freelancer marketplace markups.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-num" data-i18n="srv1_num">01 / VIDEO ENGINEERING</span>
+            <h3 data-i18n="srv1_h3">Custom Programmatic 3D Video Pipelines</h3>
+            <p data-i18n="srv1_p">
+              Turn your product data, scripts, or articles into automated 1080p Reels, Shorts, and 16:9 explainers built 100% in code.
+            </p>
+            <ul class="feature-list">
+              <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="srv1_l1">Custom Remotion 4 + React Three Fiber scene templates matched to your brand system</span></li>
+              <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="srv1_l2">Automated whisper.cpp word-level captions, TTS audio leveling (-16 LUFS), and .SRT export</span></li>
+              <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="srv1_l3">Headless Linux / Docker rendering setup tuned for fast GPU/Vulkan or cloud batch runs</span></li>
+            </ul>
+            <div class="service-cta-row">
+              <a class="button primary" href="https://contra.com/zafer_avci_ura492ms" target="_blank" rel="noreferrer" data-i18n="srv1_cta">Book on Contra (0% Fee)</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num" data-i18n="srv2_num">02 / AI AGENTS &amp; FULL-STACK</span>
+            <h3 data-i18n="srv2_h3">Human-in-the-Loop AI Workflows &amp; Web Apps</h3>
+            <p data-i18n="srv2_p">
+              Replace manual email, PDF, and spreadsheet bottlenecks with typed AI pipelines backed by SQL validation and clean operator dashboards.
+            </p>
+            <ul class="feature-list">
+              <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="srv2_l1">Python + FastAPI + LangGraph workflows with strict Pydantic schemas and live DB cross-checks</span></li>
+              <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="srv2_l2">Next.js + TypeScript + Prisma / PostgreSQL portals, review queues, and automated PDF exports</span></li>
+              <li><span class="feature-check" aria-hidden="true">✓</span><span data-i18n="srv2_l3">Native SwiftUI iOS apps &amp; Cloudflare Workers edge APIs with full source ownership</span></li>
+            </ul>
+            <div class="service-cta-row">
+              <a class="button" href="#contact" data-i18n="srv2_cta">Discuss a project</a>
+              <a class="text-link" href="https://contra.com/zafer_avci_ura492ms" target="_blank" rel="noreferrer">Contra →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DIRECT CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact-panel">
-          <div>
-            <h2 id="contact-title">Proje veya iş birliği için ulaşın.</h2>
-            <p>Web paneli, mobil uygulama, veri analizi, otomasyon veya AI destekli ürün fikirleri için doğrudan iletişim kanalları.</p>
-            <div class="contact-actions" aria-label="İletişim seçenekleri">
-              <a class="contact-link" href="mailto:zaferavci89@gmail.com">
-                <span>E-posta</span>
-                <strong>zaferavci89@gmail.com</strong>
-              </a>
-              <a class="contact-link" href="tel:+905538826863">
-                <span>Telefon</span>
-                <strong>+90 553 882 68 63</strong>
-              </a>
-              <a class="contact-link" href="https://www.linkedin.com/in/zaferavci/" target="_blank" rel="noreferrer">
-                <span>LinkedIn</span>
-                <strong>linkedin.com/in/zaferavci</strong>
-              </a>
-              <a class="contact-link" href="https://github.com/zaferavci1" target="_blank" rel="noreferrer">
-                <span>GitHub</span>
-                <strong>github.com/zaferavci1</strong>
-              </a>
-              <a class="contact-link" href="https://contra.com/zafer_avci_ura492ms" target="_blank" rel="noreferrer">
-                <span>Contra</span>
-                <strong>contra.com/zafer_avci</strong>
-              </a>
-              <a class="contact-link" href="https://dev.to/zaferavci1" target="_blank" rel="noreferrer">
-                <span>Dev.to</span>
-                <strong>dev.to/zaferavci1</strong>
-              </a>
+          <div class="contact-copy">
+            <p class="eyebrow" data-i18n="contact_eyebrow">Direct Channels</p>
+            <h2 id="contact-title" data-i18n="contact_h2">Have a pipeline, product, or AI workflow to build?</h2>
+            <p data-i18n="contact_p">
+              Reach out via email or book directly through Contra (0% commission). I respond with concrete architecture options and clear timelines.
+            </p>
+            <div class="contact-cta-row">
+              <a class="button primary" href="mailto:zaferavci89@gmail.com" data-i18n="contact_email_btn">Send Email</a>
+              <button type="button" class="button subtle" id="copy-email-btn" data-i18n="contact_copy_btn">Copy Email</button>
             </div>
           </div>
-          <a class="button primary" href="mailto:zaferavci89@gmail.com">E-posta gönder</a>
+
+          <div class="contact-grid" aria-label="Contact and profile links" data-i18n-aria="aria_contact_links">
+            <a class="contact-card wide" href="mailto:zaferavci89@gmail.com">
+              <span data-i18n="contact_lbl_email">Email</span>
+              <strong>zaferavci89@gmail.com</strong>
+            </a>
+            <a class="contact-card" href="https://contra.com/zafer_avci_ura492ms" target="_blank" rel="noreferrer">
+              <span data-i18n="contact_lbl_contra">Contra · 0% Commission</span>
+              <strong>contra.com/zafer_avci</strong>
+            </a>
+            <a class="contact-card" href="https://github.com/zaferavci1" target="_blank" rel="noreferrer">
+              <span data-i18n="contact_lbl_github">GitHub</span>
+              <strong>github.com/zaferavci1</strong>
+            </a>
+            <a class="contact-card" href="https://dev.to/zaferavci1" target="_blank" rel="noreferrer">
+              <span data-i18n="contact_lbl_devto">Dev.to · Technical Articles</span>
+              <strong>dev.to/zaferavci1</strong>
+            </a>
+            <a class="contact-card" href="https://www.linkedin.com/in/zaferavci/" target="_blank" rel="noreferrer">
+              <span data-i18n="contact_lbl_linkedin">LinkedIn</span>
+              <strong>linkedin.com/in/zaferavci</strong>
+            </a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 Zafer Avcı. Web, mobil, AI ve veri projeleri.</span>
-      <a href="#top">Başa dön</a>
+      <span data-i18n="footer_copy">© 2026 Zafer Avcı · Programmatic 3D Video &amp; Full-Stack AI Engineering.</span>
+      <div class="footer-links">
+        <a href="https://github.com/zaferavci1" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://dev.to/zaferavci1" target="_blank" rel="noreferrer">Dev.to</a>
+        <a href="https://contra.com/zafer_avci_ura492ms" target="_blank" rel="noreferrer">Contra</a>
+        <a href="#top" data-i18n="footer_top">Back to top ↑</a>
+      </div>
     </div>
   </footer>
+
+  <!-- UNIFIED LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" inert aria-labelledby="lightbox-caption">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <div class="lightbox-actions">
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+          <button type="button" class="lb-btn" id="lightbox-prev" data-i18n="lb_prev">Prev</button>
+          <button type="button" class="lb-btn" id="lightbox-next" data-i18n="lb_next">Next</button>
+          <button type="button" class="lb-btn" id="lightbox-close" data-i18n="lb_close">Close</button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lightbox-stage"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.1/dist/embed.global.js" defer data-auto-init></script>
 </body>
 </html>
