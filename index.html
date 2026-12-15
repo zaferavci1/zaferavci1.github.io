@@ -522,6 +522,60 @@
       grid-column: span 2;
     }
 
+    .project-card.spotlight {
+      grid-column: 1 / -1;
+    }
+
+    .spotlight-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: clamp(20px, 3vw, 34px);
+      align-items: center;
+    }
+
+    .spotlight-media {
+      display: grid;
+      gap: 10px;
+    }
+
+    .spotlight-media img,
+    .project-preview {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--line-soft);
+      object-fit: cover;
+    }
+
+    .spotlight-thumbs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .project-preview-wrap {
+      margin-bottom: 18px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--line-soft);
+      max-height: 220px;
+    }
+
+    .project-preview-wrap img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .spotlight-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
     .project-card:hover {
       border-color: oklch(from var(--accent) l c h / 0.55);
       transform: translateY(-2px);
@@ -1077,21 +1131,30 @@
         </div>
 
         <div class="projects-grid">
-          <article class="project-card featured">
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="chip">Starter Kit · $49</span>
-                <span class="chip">Remotion 4</span>
-                <span class="chip">Three.js</span>
-                <span class="chip">TypeScript</span>
-                <span class="chip">whisper.cpp</span>
+          <article class="project-card featured spotlight">
+            <div class="project-body spotlight-layout">
+              <div>
+                <div class="project-meta">
+                  <span class="chip">Starter Kit · $49</span>
+                  <span class="chip">Remotion 4</span>
+                  <span class="chip">Three.js</span>
+                  <span class="chip">TypeScript</span>
+                  <span class="chip">whisper.cpp</span>
+                </div>
+                <h3>Remotion 4 + Three.js Linux Reels Starter Kit</h3>
+                <p>JSON senaryolarından tek CLI komutuyla 1080×1920 dikey Reels/Shorts ve 16:9 video üreten deterministik 3D video motoru şablonu. Headless Linux (Vulkan/Swangle) ve macOS uyumlu.</p>
+                <p class="project-note">React Three Fiber otomatik kamera çerçeveleme, iki geçişli FFmpeg -16 LUFS ses normalizasyonu, Needleman-Wunsch whisper.cpp kelime bazlı altyazı hizalama, .srt ve 1:1 kapak üretimi içerir.</p>
+                <div class="project-links" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;">
+                  <a class="button primary" href="https://buy.polar.sh/polar_cl_MVghlNCnZ4YaAe7kCNXcRxjFLNHQSLiUWWrq80hxQim" data-polar-checkout data-polar-checkout-theme="dark">Starter Kit Satın Al ($49)</a>
+                  <a class="text-link" href="https://dev.to/zaferavci1/benchmarking-remotion-4-threejs-headless-rendering-ubuntu-linux-vulkanegl-vs-apple-m3-2g8" target="_blank" rel="noreferrer">Linux vs M3 Benchmark (Dev.to)</a>
+                </div>
               </div>
-              <h3>Remotion 4 + Three.js Linux Reels Starter Kit</h3>
-              <p>JSON senaryolarından tek CLI komutuyla 1080×1920 dikey Reels/Shorts ve 16:9 video üreten deterministik 3D video motoru şablonu. Headless Linux (Vulkan/Swangle) ve macOS uyumlu.</p>
-              <p class="project-note">React Three Fiber otomatik kamera çerçeveleme, iki geçişli FFmpeg -16 LUFS ses normalizasyonu, Needleman-Wunsch whisper.cpp kelime bazlı altyazı hizalama, .srt ve 1:1 kapak üretimi içerir.</p>
-              <div class="project-links" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;">
-                <a class="button primary" href="https://buy.polar.sh/polar_cl_MVghlNCnZ4YaAe7kCNXcRxjFLNHQSLiUWWrq80hxQim" data-polar-checkout data-polar-checkout-theme="dark">Starter Kit Satın Al ($49)</a>
-                <a class="text-link" href="https://dev.to/zaferavci1/benchmarking-remotion-4-threejs-headless-rendering-ubuntu-linux-vulkanegl-vs-apple-m3-2g8" target="_blank" rel="noreferrer">Linux vs M3 Benchmark (Dev.to)</a>
+              <div class="spotlight-media">
+                <img src="assets/remotion-kit-cover.webp" alt="Remotion 4 + Three.js Linux Reels Starter Kit önizleme" width="1200" height="900" loading="lazy">
+                <div class="spotlight-thumbs">
+                  <img src="assets/remotion-kit-architecture.webp" alt="Programatik video üretim hattı mimarisi" width="1200" height="900" loading="lazy">
+                  <img src="assets/remotion-kit-outputs.webp" alt="Remotion 3D Reels çıktı örnekleri" width="1200" height="900" loading="lazy">
+                </div>
               </div>
             </div>
           </article>
@@ -1133,14 +1196,18 @@
 
           <article class="project-card compact">
             <div class="project-body">
+              <div class="project-preview-wrap">
+                <img src="assets/cat-name-studio.webp" alt="Cat Name Studio v3 iOS ekran görüntüsü" width="720" height="1558" loading="lazy">
+              </div>
               <div class="project-meta">
                 <span class="chip private">Özel repo</span>
                 <span class="chip">SwiftUI</span>
-                <span class="chip">Firebase</span>
+                <span class="chip">SwiftData</span>
+                <span class="chip">StoreKit 2</span>
               </div>
-              <h3>CatNameCreator</h3>
-              <p>Kedi fotoğrafı ile AI destekli isim önerileri, favoriler, premium isim paketleri, kedi profilleri, sağlık kayıtları ve bildirimleri içeren iOS uygulaması.</p>
-              <p class="project-note">Firebase Auth, Firestore, Storage, Analytics, StoreKit 2 ve offline destek gibi mobil ürün parçalarını bir araya getiriyor.</p>
+              <h3>Cat Name Studio (v3.0)</h3>
+              <p>8 dilde kedi fotoğrafından isim önerileri, yerel öncelikli kedi profilleri, aşı/sağlık kayıtları ve hatırlatıcılar içeren native iOS uygulaması.</p>
+              <p class="project-note">Apple Vision cihaz içi doğrulama, SwiftData, StoreKit 2 ve HMAC imzalı Cloudflare Worker proxy mimarisi.</p>
             </div>
           </article>
 
