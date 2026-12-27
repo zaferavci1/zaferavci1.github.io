@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#121417" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121417" />
+  <meta name="color-scheme" content="light" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Çaycuma Emlak | Çaycuma, Filyos &amp; Saltukova Güvenilir Gayrimenkul Danışmanlığı</title>
+  <meta
+    name="description"
+    content="Çaycuma Merkez, Filyos, Saltukova ve çevre köylerde satılık ve kiralık daire, müstakil ev, arsa, tarla ve iş yeri ilanları, ücretsiz değer tespiti ve güvenli tapu danışmanlığı."
+  />
+  <style>
+    :root {
+      --bg: #F4F4F1;
+      --surface: #FFFFFF;
+      --surface-subtle: #EAEAE4;
+      --graphite: #121417;
+      --graphite-card: #1B1F24;
+      --graphite-elevated: #242930;
+      --graphite-border: #2C323B;
+      --copper: #C85A32;
+      --copper-hover: #AE4A26;
+      --copper-soft: rgba(200, 90, 50, 0.11);
+      --copper-border: rgba(200, 90, 50, 0.34);
+      --brass: #D99B26;
+      --brass-soft: rgba(217, 155, 38, 0.16);
+      --brass-border: rgba(217, 155, 38, 0.38);
+      --teal: #0F766E;
+      --teal-hover: #0B5C56;
+      --teal-soft: rgba(15, 118, 110, 0.14);
+      --teal-border: rgba(15, 118, 110, 0.35);
+      --ink: #121417;
+      --ink-2: #374151;
+      --ink-muted: #5A626E;
+      --ink-on-dark: #F9FAFB;
+      --ink-on-dark-muted: #B6BEC8;
+      --border: #E0E0D9;
+      --border-strong: #C9C9C0;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-xs: 0 1px 2px rgba(18, 20, 23, 0.06);
+      --shadow-sm: 0 10px 26px rgba(18, 20, 23, 0.07), 0 1px 3px rgba(18, 20, 23, 0.05);
+      --shadow-md: 0 22px 48px rgba(18, 20, 23, 0.14), 0 2px 8px rgba(18, 20, 23, 0.06);
+      --shadow-dark: 0 22px 48px rgba(0, 0, 0, 0.36), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+      --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-text-size-adjust: 100%;
+      overscroll-behavior-y: none;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    }
+
+    @media (min-width: 769px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: var(--font-display);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    button, a, [role="button"], .chip, .tab-btn, summary {
+      touch-action: manipulation;
+    }
+
+    button, [role="button"], .chip, .btn, .tab-btn {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      font-family: inherit;
+    }
+
+    input, textarea, select {
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--copper);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding-left: max(16px, env(safe-area-inset-left, 0px));
+      padding-right: max(16px, env(safe-area-inset-right, 0px));
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-left: 28px;
+        padding-right: 28px;
+      }
+    }
+
+    /* Header (Deep Anthracite / Graphite) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(18, 20, 23, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--graphite-border);
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      flex: 0 0 38px;
+      border-radius: 10px;
+      background: var(--graphite-card);
+      border: 1px solid var(--graphite-border);
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 17px;
+      line-height: 1.1;
+      color: var(--ink-on-dark);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-name span {
+      color: var(--copper);
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-on-dark-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .header-nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-on-dark-muted);
+      padding: 6px 2px;
+      transition: color 150ms var(--ease-out);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (min-width: 900px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 140ms var(--ease-out), background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0 12px;
+      font-size: 13.5px;
+      border-radius: 10px;
+    }
+
+    .btn-primary {
+      background: var(--graphite);
+      color: var(--ink-on-dark);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .btn-copper {
+      background: var(--copper);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 8px 22px rgba(200, 90, 50, 0.28);
+    }
+
+    .btn-teal {
+      background: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(15, 118, 110, 0.2);
+    }
+
+    .btn-wa-subtle {
+      background: var(--graphite-card);
+      color: var(--ink-on-dark);
+      border-color: #363D47;
+    }
+
+    .btn-wa-subtle .wa-icon {
+      color: #2DD4BF;
+      flex-shrink: 0;
+    }
+
+    .btn-dark-outline {
+      background: var(--graphite-card);
+      color: var(--ink-on-dark);
+      border-color: #363D47;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: transparent;
+    }
+
+    .header-phone-btn {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .header-phone-btn {
+        display: inline-flex;
+      }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .header-nav a:hover {
+        color: var(--ink-on-dark);
+      }
+      .btn-primary:hover {
+        background: var(--graphite-elevated);
+      }
+      .btn-copper:hover {
+        background: var(--copper-hover);
+      }
+      .btn-teal:hover {
+        background: var(--teal-hover);
+      }
+      .btn-wa-subtle:hover {
+        background: var(--graphite-elevated);
+        border-color: var(--teal);
+      }
+      .btn-dark-outline:hover {
+        background: var(--graphite-elevated);
+        border-color: #525B68;
+      }
+      .btn-outline:hover {
+        border-color: var(--graphite);
+        background: #FAFAF8;
+      }
+      .card-hover:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+      }
+      .section .chip:hover:not([aria-pressed="true"]) {
+        background: #E4E4DC;
+      }
+      .hero .chip:hover:not([aria-pressed="true"]) {
+        background: var(--graphite-elevated);
+        border-color: #454E5A;
+      }
+    }
+
+    /* Hero (Architectural Graphite & Copper) */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(900px 420px at 82% -10%, rgba(200, 90, 50, 0.14), transparent 65%),
+        radial-gradient(640px 360px at 8% 100%, rgba(217, 155, 38, 0.08), transparent 60%),
+        var(--graphite);
+      color: var(--ink-on-dark);
+      padding: 26px 0 34px;
+      border-bottom: 1px solid var(--graphite-border);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 40px 0 54px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 36px;
+        align-items: center;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--graphite-card);
+      color: #F3C669;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      margin-bottom: 14px;
+      border: 1px solid var(--brass-border);
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--copper);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      color: var(--ink-on-dark);
+      font-size: clamp(29px, 5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      color: #D1D5DB;
+      max-width: 56ch;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta-row .btn {
+      flex: 1 1 190px;
+    }
+
+    @media (min-width: 540px) {
+      .hero-cta-row .btn {
+        flex: 0 1 auto;
+      }
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      background: var(--graphite-card);
+      border: 1px solid var(--graphite-border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .trust-stat {
+      min-width: 0;
+    }
+
+    .trust-stat + .trust-stat {
+      border-left: 1px solid var(--graphite-border);
+      padding-left: 12px;
+    }
+
+    .trust-val {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink-on-dark);
+      line-height: 1.1;
+      margin-bottom: 3px;
+    }
+
+    .trust-lbl {
+      font-size: 12px;
+      color: var(--ink-on-dark-muted);
+      line-height: 1.3;
+    }
+
+    /* Interactive Valuation & Inquiry Widget (Graphite Card Surface) */
+    .lead-card {
+      background: var(--graphite-card);
+      border: 1px solid var(--graphite-border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-dark);
+      overflow: hidden;
+    }
+
+    .lead-card-head {
+      background: rgba(18, 20, 23, 0.65);
+      border-bottom: 1px solid var(--graphite-border);
+      color: var(--ink-on-dark);
+      padding: 16px 18px 14px;
+    }
+
+    .lead-card-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .lead-card-title-row h2 {
+      color: var(--ink-on-dark);
+      font-size: 17.5px;
+      font-weight: 700;
+    }
+
+    .badge-free {
+      background: var(--brass);
+      color: #121417;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--graphite);
+      border: 1px solid var(--graphite-border);
+      padding: 4px;
+      border-radius: 12px;
+    }
+
+    .tab-btn {
+      border: 0;
+      border-radius: 9px;
+      min-height: 40px;
+      padding: 6px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-on-dark-muted);
+      background: transparent;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .tab-btn:active {
+      transform: scale(0.98);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--ink-on-dark);
+      color: var(--graphite);
+      font-weight: 700;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .lead-card-body {
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #D1D5DB;
+      margin-bottom: 7px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), color 140ms var(--ease-out);
+    }
+
+    .hero .chip {
+      background: var(--graphite);
+      border-color: var(--graphite-border);
+      color: #E5E7EB;
+    }
+
+    .chip:active {
+      transform: scale(0.96);
+    }
+
+    .chip[aria-pressed="true"] {
+      background: var(--graphite);
+      border-color: var(--graphite);
+      color: var(--ink-on-dark);
+    }
+
+    .hero .chip[aria-pressed="true"] {
+      background: rgba(200, 90, 50, 0.22);
+      border-color: var(--copper);
+      color: #FFFFFF;
+    }
+
+    .form-row-2 {
+      display: grid;
+      gap: 12px;
+    }
+
+    @media (min-width: 520px) {
+      .form-row-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .input-control {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid #353C47;
+      background: var(--graphite);
+      color: var(--ink-on-dark);
+      color-scheme: dark;
+      font-size: 16px;
+      transition: border-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
+    }
+
+    .lead-card select option {
+      background: var(--graphite-card);
+      color: var(--ink-on-dark);
+    }
+
+    .input-control::placeholder {
+      color: #8A93A0;
+    }
+
+    .input-control:focus {
+      outline: none;
+      border-color: var(--copper);
+      box-shadow: 0 0 0 3px rgba(200, 90, 50, 0.24);
+    }
+
+    .wa-preview-box {
+      background: var(--graphite);
+      border: 1px solid var(--graphite-border);
+      border-left: 3px solid var(--teal);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #E5E7EB;
+      line-height: 1.48;
+    }
+
+    .wa-preview-box strong {
+      display: block;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #5EEAD4;
+      margin-bottom: 4px;
+    }
+
+    .lead-actions {
+      display: grid;
+      gap: 8px;
+    }
+
+    @media (min-width: 480px) {
+      .lead-actions {
+        grid-template-columns: 1fr auto;
+      }
+    }
+
+    /* Sections (Cool Limestone #F4F4F1 & Pure White #FFFFFF) */
+    .section {
+      padding: 36px 0;
+    }
+
+    @media (min-width: 900px) {
+      .section {
+        padding: 56px 0;
+      }
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .section-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+
+    .section h2 {
+      font-size: clamp(23px, 3.6vw, 32px);
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      color: var(--ink-2);
+      max-width: 62ch;
+      font-size: 15.5px;
+    }
+
+    /* Portfolio Summary Strip */
+    .cat-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    /* Listings Grid */
+    .listings-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 640px) {
+      .listings-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1000px) {
+      .listings-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .listing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-xs);
+      transition: transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .listing-card[hidden] {
+      display: none;
+    }
+
+    .listing-media {
+      position: relative;
+      background: var(--graphite);
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+
+    .listing-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .listing-badge-row {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .pill-graphite {
+      background: rgba(18, 20, 23, 0.88);
+      color: var(--ink-on-dark);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .pill-brass {
+      background: var(--brass);
+      color: #121417;
+    }
+
+    .pill-copper {
+      background: var(--copper);
+      color: #FFFFFF;
+    }
+
+    .pill-teal {
+      background: var(--teal);
+      color: #FFFFFF;
+    }
+
+    .listing-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .listing-loc {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--copper);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .listing-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .listing-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .spec-tag {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px 8px;
+    }
+
+    .listing-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+    }
+
+    .listing-footer .btn {
+      flex: 1;
+      min-height: 40px;
+      font-size: 13px;
+      padding: 0 10px;
+    }
+
+    /* Guides & Social Proof */
+    .split-2 {
+      display: grid;
+      gap: 20px;
+    }
+
+    @media (min-width: 860px) {
+      .split-2 {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+    }
+
+    .panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .panel-dark {
+      background: var(--graphite);
+      color: var(--ink-on-dark);
+      border-color: var(--graphite-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-dark h3 {
+      color: var(--ink-on-dark);
+    }
+
+    .panel-dark p {
+      color: #D1D5DB;
+    }
+
+    .guide-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .guide-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      transition: transform 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .guide-item:active {
+      transform: scale(0.985);
+    }
+
+    .guide-date {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--copper);
+      margin-bottom: 2px;
+    }
+
+    .guide-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 0 13px;
+      border-radius: 10px;
+      background: var(--graphite-card);
+      border: 1px solid #353C47;
+      color: var(--ink-on-dark);
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .social-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Process Cards */
+    .process-grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 640px) {
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .process-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .process-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--graphite);
+      color: var(--brass);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+    }
+
+    .process-card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .process-card p {
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .promises-bar {
+      margin-top: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: grid;
+      gap: 10px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    @media (min-width: 768px) {
+      .promises-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .promise-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .promise-check {
+      color: var(--copper);
+      flex: 0 0 18px;
+      margin-top: 2px;
+    }
+
+    /* Office & Contact */
+    .office-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      gap: 20px;
+    }
+
+    @media (min-width: 820px) {
+      .office-card {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 28px;
+      }
+    }
+
+    .meta-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .meta-k {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+
+    .meta-v {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .office-cta-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .office-cta-stack {
+      display: grid;
+      gap: 9px;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 24px 0 32px;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    /* Mobile Sticky Action Bar */
+    .mobile-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(18, 20, 23, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--graphite-border);
+      padding: 10px max(14px, env(safe-area-inset-left, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-right, 0px));
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 8px;
+      box-shadow: 0 -10px 26px rgba(0, 0, 0, 0.24);
+    }
+
+    @media (min-width: 769px) {
+      .mobile-dock {
+        display: none;
+      }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .guide-item:hover {
+        border-color: var(--copper);
+        transform: translateY(-1px);
+      }
+      .social-btn:hover {
+        background: var(--graphite-elevated);
+        border-color: var(--copper);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Çaycuma Emlak ana sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M3 10.5L12 3L21 10.5V20C21 20.55 20.55 21 20 21H4C3.45 21 3 20.55 3 20V10.5Z" stroke="#C85A32" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M9 21V13.5H15V21" stroke="#F9FAFB" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">çaycumaemlak<span>.com</span></span>
+          <span class="brand-sub">Yetki No: 6700090 · 2015'ten Beri</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Ana menü">
+        <a href="#degerleme">Ücretsiz Değerleme</a>
+        <a href="#portfoy">Portföy (282)</a>
+        <a href="#rehber">Rehber &amp; Video</a>
+        <a href="#iletisim">Ofis &amp; İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-dark-outline btn-sm header-phone-btn" href="tel:+905418120145">
+          0541 812 01 45
+        </a>
+        <a class="btn btn-wa-subtle btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C3%87aycuma%20Emlak%20ile%20dan%C4%B1%C5%9Fmanl%C4%B1k%20hakk%C4%B1nda%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" rel="noopener">
+          <svg class="wa-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Instant Valuation Widget -->
+    <section class="hero" id="degerleme">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Çaycuma Merkez · Filyos · Saltukova · Türkali
+          </div>
+          <h1>Çaycuma ve Filyos'ta Doğru Fiyat, Güvenli Tapu.</h1>
+          <p class="hero-lead">
+            Turhan Karabulut yönetimindeki yerel ekibimizle daire, müstakil ev, arsa, tarla ve iş yeri alım-satımında gerçek satış verisine dayalı ücretsiz değer tespiti, drone tanıtımı ve Tapu Güvenli Ödeme rehberliği sunuyoruz.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-copper" href="#talep-olustur">
+              Ücretsiz Değer Tespiti Al
+            </a>
+            <a class="btn btn-dark-outline" href="#portfoy">
+              Aktif İlanları İncele
+            </a>
+          </div>
+
+          <div class="trust-strip" aria-label="Çaycuma Emlak doğrulanmış veriler">
+            <div class="trust-stat">
+              <div class="trust-val">200+</div>
+              <div class="trust-lbl">Aracılık edilen mülk satışı</div>
+            </div>
+            <div class="trust-stat">
+              <div class="trust-val">2015</div>
+              <div class="trust-lbl">Yılından beri Çaycuma'da</div>
+            </div>
+            <div class="trust-stat">
+              <div class="trust-val">282</div>
+              <div class="trust-lbl">Emlak ilanı · Yetki No 6700090</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive WhatsApp Pre-Lead Builder -->
+        <div class="lead-card" id="talep-olustur">
+          <div class="lead-card-head">
+            <div class="lead-card-title-row">
+              <h2>1 Dakikada Hızlı Talep</h2>
+              <span class="badge-free">Aynı Gün Dönüş</span>
+            </div>
+            <div class="mode-tabs" role="tablist" aria-label="Talep türü">
+              <button class="tab-btn" type="button" role="tab" id="tab-sell" aria-selected="true" data-mode="sell">
+                Mülkümü Sat
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-buy" aria-selected="false" data-mode="buy">
+                Mülk Arıyorum
+              </button>
+            </div>
+          </div>
+
+          <div class="lead-card-body">
+            <div id="sell-action-wrap">
+              <span class="field-label">İşlem Türü</span>
+              <div class="chip-group" data-group="action">
+                <button class="chip" type="button" aria-pressed="true" data-val="Satmak istiyorum">Satmak İstiyorum</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Kiraya vermek istiyorum">Kiraya Vermek İstiyorum</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="field-label">Mülk Türü</span>
+              <div class="chip-group" data-group="ptype">
+                <button class="chip" type="button" aria-pressed="true" data-val="Daire">Daire</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Müstakil Ev">Müstakil Ev</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Arsa">Arsa</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Tarla">Tarla</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="İş Yeri">İş Yeri</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="field-label">Konum</span>
+              <div class="chip-group" data-group="area">
+                <button class="chip" type="button" aria-pressed="true" data-val="Çaycuma Merkez">Çaycuma Merkez</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Filyos">Filyos</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Saltukova">Saltukova</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Türkali">Türkali</button>
+                <button class="chip" type="button" aria-pressed="false" data-val="Çevre Köyler">Çevre Köyler</button>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="detail-input">Oda / m² veya Parsel Notu</label>
+                <input
+                  id="detail-input"
+                  class="input-control"
+                  type="text"
+                  placeholder="Örn: 2+1, 95 m² / parsel"
+                  enterkeyhint="done"
+                />
+              </div>
+              <div>
+                <label class="field-label" for="time-select">Uygun Zaman</label>
+                <select id="time-select" class="input-control">
+                  <option value="Gün içinde aranmak istiyorum">Gün içinde arayın</option>
+                  <option value="Öğleden önce uygunum (09:30–12:30)">Öğleden önce</option>
+                  <option value="Öğleden sonra uygunum (13:00–18:00)">Öğleden sonra</option>
+                  <option value="WhatsApp üzerinden yazışmayı tercih ederim">Sadece WhatsApp</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="wa-preview-box" aria-live="polite">
+              <strong>WhatsApp Mesaj Önizlemesi</strong>
+              <span id="wa-preview-text"></span>
+            </div>
+
+            <div class="lead-actions">
+              <a id="wa-send-btn" class="btn btn-copper" href="https://wa.me/905418120145" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                WhatsApp ile Gönder (0541 812 01 45)
+              </a>
+              <button id="copy-msg-btn" class="btn btn-dark-outline" type="button">
+                Kopyala
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Cool Limestone #F4F4F1 + White Cards) -->
+    <section class="section" id="portfoy">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head" style="margin-bottom:0;">
+            <span class="section-kicker">Doğrulanmış İlan Vitrini</span>
+            <h2>Bölgeye Özel Öne Çıkan Mülkler</h2>
+            <p class="section-desc">
+              Sitemizdeki aktif 282 emlak ilanı (170 Konut, 87 Arsa, 13 Tarla, 12 İşyeri) arasından öne çıkan seçkin portföyler. Güncel fiyat ve yerinde gösterim için doğrudan WhatsApp'tan ulaşabilirsiniz.
+            </p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/" target="_blank" rel="noopener">
+            Tüm 282 İlanı Gör →
+          </a>
+        </div>
+
+        <div class="cat-bar" role="group" aria-label="İlan kategorisi filtreleri">
+          <button class="chip" type="button" aria-pressed="true" data-filter="all">Tümü (6)</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="konut">Konut (170 İlan)</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="arsa">Arsa &amp; Tarla (100 İlan)</button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="acil">Acil &amp; Fırsat</button>
+        </div>
+
+        <div class="listings-grid" id="listings-grid">
+          <!-- Card 1: 469 -->
+          <article class="listing-card card-hover" data-cat="konut">
+            <div class="listing-media">
+              <img
+                width="640"
+                height="400"
+                alt="Çaycuma Güdüllü Köyünde 2 katlı müstakil ev ve 1250 metrekare bahçe illüstrasyonu"
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23121417'/%3E%3Cstop offset='100%25' stop-color='%23232931'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23g1)'/%3E%3Cpath d='M0 315 Q160 280 340 310 T640 295 L640 400 L0 400 Z' fill='%230F766E' opacity='0.45'/%3E%3Crect x='185' y='160' width='270' height='155' rx='8' fill='%23F4F4F1'/%3E%3Cpath d='M165 165 L320 82 L475 165 Z' fill='%23C85A32'/%3E%3Crect x='220' y='190' width='48' height='42' rx='4' fill='%231B1F24'/%3E%3Crect x='296' y='190' width='48' height='42' rx='4' fill='%231B1F24'/%3E%3Crect x='372' y='190' width='48' height='42' rx='4' fill='%231B1F24'/%3E%3Crect x='295' y='252' width='50' height='63' rx='4' fill='%23121417'/%3E%3Ccircle cx='120' cy='250' r='44' fill='%230F766E' opacity='0.8'/%3E%3Ccircle cx='520' cy='240' r='52' fill='%231B4D47'/%3E%3C/svg%3E"
+              />
+              <div class="listing-badge-row">
+                <span class="pill pill-graphite">İlan No: 469</span>
+                <span class="pill pill-copper">Müstakil + Bahçe</span>
+              </div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-loc">Zonguldak / Çaycuma · Güdüllü Köyü</div>
+              <h3 class="listing-title">2 Katlı Müstakil Ev + 1.250 m² Bahçe</h3>
+              <div class="listing-specs">
+                <span class="spec-tag">160 m² Brüt</span>
+                <span class="spec-tag">2+1</span>
+                <span class="spec-tag">1.250 m² Bahçe</span>
+              </div>
+              <div class="listing-footer">
+                <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/caycuma-gudullu-koyunde-2-katli-mustakil-ev1250m2-bahce-469" target="_blank" rel="noopener">İlanı Gör</a>
+                <a class="btn btn-teal btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C4%B0lan%20No%20469%20(G%C3%BCd%C3%BCll%C3%BC%202%20Kat%20M%C3%BCstakil%20Ev)%20hakk%C4%B1nda%20g%C3%BCncel%20fiyat%20ve%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">Fiyat Sor</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: 468 -->
+          <article class="listing-card card-hover" data-cat="konut">
+            <div class="listing-media">
+              <img
+                width="640"
+                height="400"
+                alt="Deniz manzaralı 1+1 balkonlu 65 metrekare daire mimari illüstrasyonu"
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23121417'/%3E%3Cstop offset='100%25' stop-color='%230F4C4A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23g2)'/%3E%3Cpath d='M0 295 Q160 275 320 295 T640 285 L640 400 L0 400 Z' fill='%23121417' opacity='0.6'/%3E%3Crect x='200' y='88' width='240' height='255' rx='10' fill='%23F4F4F1'/%3E%3Crect x='225' y='115' width='84' height='52' rx='4' fill='%231B1F24'/%3E%3Crect x='331' y='115' width='84' height='52' rx='4' fill='%231B1F24'/%3E%3Crect x='225' y='186' width='190' height='54' rx='4' fill='%23C85A32'/%3E%3Crect x='225' y='258' width='84' height='52' rx='4' fill='%231B1F24'/%3E%3Crect x='331' y='258' width='84' height='52' rx='4' fill='%231B1F24'/%3E%3C/svg%3E"
+              />
+              <div class="listing-badge-row">
+                <span class="pill pill-graphite">İlan No: 468</span>
+                <span class="pill pill-brass">Deniz Manzaralı</span>
+              </div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-loc">Zonguldak / Çaycuma Bölgesi</div>
+              <h3 class="listing-title">Deniz Manzaralı 1+1 Balkonlu Daire</h3>
+              <div class="listing-specs">
+                <span class="spec-tag">65 m²</span>
+                <span class="spec-tag">1+1</span>
+                <span class="spec-tag">Balkonlu</span>
+              </div>
+              <div class="listing-footer">
+                <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/caycuma-emlaktan-deniz-manzarali-11-daire65m2balkonlu-468" target="_blank" rel="noopener">İlanı Gör</a>
+                <a class="btn btn-teal btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C4%B0lan%20No%20468%20(Deniz%20Manzaral%C4%B1%201%2B1%2065m2%20Daire)%20hakk%C4%B1nda%20g%C3%BCncel%20fiyat%20ve%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">Fiyat Sor</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: 465 -->
+          <article class="listing-card card-hover" data-cat="konut">
+            <div class="listing-media">
+              <img
+                width="640"
+                height="400"
+                alt="Çaycuma Merkezde 4+1 teraslı 250 metrekare dubleks daire mimari illüstrasyonu"
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23121417'/%3E%3Crect x='150' y='74' width='340' height='270' rx='10' fill='%23F4F4F1'/%3E%3Crect x='175' y='98' width='290' height='64' rx='6' fill='%23D99B26'/%3E%3Crect x='175' y='182' width='135' height='60' rx='4' fill='%231B1F24'/%3E%3Crect x='330' y='182' width='135' height='60' rx='4' fill='%231B1F24'/%3E%3Crect x='175' y='262' width='135' height='60' rx='4' fill='%23C85A32'/%3E%3Crect x='330' y='262' width='135' height='60' rx='4' fill='%231B1F24'/%3E%3C/svg%3E"
+              />
+              <div class="listing-badge-row">
+                <span class="pill pill-graphite">İlan No: 465</span>
+                <span class="pill pill-copper">Teraslı Dubleks</span>
+              </div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-loc">Zonguldak / Çaycuma Merkez</div>
+              <h3 class="listing-title">Merkezde 250 m² 4+1 Teraslı Dubleks</h3>
+              <div class="listing-specs">
+                <span class="spec-tag">260 m² Brüt</span>
+                <span class="spec-tag">4+1 Dubleks</span>
+                <span class="spec-tag">Teraslı</span>
+              </div>
+              <div class="listing-footer">
+                <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/caycuma-emlaktan-merkezde-250m2-41-terasli-dubleks-daire-465" target="_blank" rel="noopener">İlanı Gör</a>
+                <a class="btn btn-teal btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C4%B0lan%20No%20465%20(Merkez%204%2B1%20Terasl%C4%B1%20Dubleks)%20hakk%C4%B1nda%20g%C3%BCncel%20fiyat%20ve%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">Fiyat Sor</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: 457 -->
+          <article class="listing-card card-hover" data-cat="konut acil">
+            <div class="listing-media">
+              <img
+                width="640"
+                height="400"
+                alt="Çaycuma Pehlivanlar Mahallesi 1+1 sıfır asansörlü doğalgazlı daire illüstrasyonu"
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%231B1F24'/%3E%3Crect x='215' y='64' width='210' height='286' rx='10' fill='%23FFFFFF'/%3E%3Crect x='240' y='92' width='68' height='48' rx='4' fill='%23121417'/%3E%3Crect x='332' y='92' width='68' height='48' rx='4' fill='%23121417'/%3E%3Crect x='240' y='158' width='68' height='48' rx='4' fill='%230F766E'/%3E%3Crect x='332' y='158' width='68' height='48' rx='4' fill='%23121417'/%3E%3Crect x='240' y='224' width='68' height='48' rx='4' fill='%23121417'/%3E%3Crect x='332' y='224' width='68' height='48' rx='4' fill='%23C85A32'/%3E%3Crect x='286' y='294' width='68' height='56' rx='4' fill='%23121417'/%3E%3C/svg%3E"
+              />
+              <div class="listing-badge-row">
+                <span class="pill pill-graphite">İlan No: 457</span>
+                <span class="pill pill-brass">Acil Vitrin</span>
+              </div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-loc">Çaycuma / Pehlivanlar Mah.</div>
+              <h3 class="listing-title">Sıfır 1+1 Asansörlü Doğalgazlı Daire</h3>
+              <div class="listing-specs">
+                <span class="spec-tag">55 m² Brüt · 50 m² Net</span>
+                <span class="spec-tag">2. Kat</span>
+                <span class="spec-tag">Doğalgaz</span>
+              </div>
+              <div class="listing-footer">
+                <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/caycuma-pehlivanlar-mahallesi-satilik-11-sifir-asansorlu-dogalgazli-daire-457" target="_blank" rel="noopener">İlanı Gör</a>
+                <a class="btn btn-teal btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C4%B0lan%20No%20457%20(Pehlivanlar%20S%C4%B1f%C4%B1r%201%2B1%20Daire)%20hakk%C4%B1nda%20g%C3%BCncel%20fiyat%20ve%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">Fiyat Sor</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: 455 -->
+          <article class="listing-card card-hover" data-cat="arsa">
+            <div class="listing-media">
+              <img
+                width="640"
+                height="400"
+                alt="Çaycuma Dereli Köyünde yolu açık 3617 metrekare yatırımlık arazi parsel illüstrasyonu"
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23121417'/%3E%3Cpath d='M0 240 L640 180 L640 400 L0 400 Z' fill='%231B1F24'/%3E%3Cpolygon points='170,120 470,100 510,275 140,290' fill='%230F766E' opacity='0.65' stroke='%23D99B26' stroke-width='5' stroke-dasharray='12 8'/%3E%3Cpath d='M60 350 Q320 315 580 345' stroke='%23F4F4F1' stroke-width='10' fill='none' opacity='0.85'/%3E%3Ccircle cx='325' cy='195' r='16' fill='%23C85A32'/%3E%3C/svg%3E"
+              />
+              <div class="listing-badge-row">
+                <span class="pill pill-graphite">İlan No: 455</span>
+                <span class="pill pill-teal">Parsel İşaretli</span>
+              </div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-loc">Zonguldak / Çaycuma · Dereli Köyü</div>
+              <h3 class="listing-title">Manzaralı Yatırımlık 3.617 m² Arazi</h3>
+              <div class="listing-specs">
+                <span class="spec-tag">3.617 m²</span>
+                <span class="spec-tag">Yolu Açık</span>
+                <span class="spec-tag">Yatırımlık</span>
+              </div>
+              <div class="listing-footer">
+                <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/dereli-koyunde-manzarali-yatirimlik-3617m2-araziyolu-acik-455" target="_blank" rel="noopener">İlanı Gör</a>
+                <a class="btn btn-teal btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C4%B0lan%20No%20455%20(Dereli%20K%C3%B6y%C3%BC%203617m2%20Arazi)%20hakk%C4%B1nda%20g%C3%BCncel%20fiyat%20ve%20parsel%20bilgisi%20alabilir%20miyim%3F" target="_blank" rel="noopener">Fiyat Sor</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: 463 -->
+          <article class="listing-card card-hover" data-cat="konut arsa acil">
+            <div class="listing-media">
+              <img
+                width="640"
+                height="400"
+                alt="Türkali sahilinde denize sıfır 2 katlı müstakil ev ve 191 metrekare arsa illüstrasyonu"
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23121417'/%3E%3Crect x='0' y='265' width='640' height='135' fill='%230F766E' opacity='0.5'/%3E%3Crect x='190' y='138' width='260' height='155' rx='8' fill='%23FFFFFF'/%3E%3Cpath d='M172 142 L320 76 L468 142 Z' fill='%23C85A32'/%3E%3Crect x='225' y='170' width='76' height='46' rx='4' fill='%231B1F24'/%3E%3Crect x='339' y='170' width='76' height='46' rx='4' fill='%231B1F24'/%3E%3Crect x='288' y='234' width='64' height='59' rx='4' fill='%23D99B26'/%3E%3C/svg%3E"
+              />
+              <div class="listing-badge-row">
+                <span class="pill pill-graphite">İlan No: 463</span>
+                <span class="pill pill-brass">Denize Sıfır</span>
+              </div>
+            </div>
+            <div class="listing-body">
+              <div class="listing-loc">Zonguldak / Türkali (Kilimli)</div>
+              <h3 class="listing-title">Denize Sıfır 2 Katlı Müstakil Ev + 191 m² Arsa</h3>
+              <div class="listing-specs">
+                <span class="spec-tag">2 Katlı Müstakil</span>
+                <span class="spec-tag">191 m² Arsa</span>
+                <span class="spec-tag">Sahil Hattı</span>
+              </div>
+              <div class="listing-footer">
+                <a class="btn btn-outline btn-sm" href="https://www.caycumaemlak.com/turkalide-denize-sifir-satilik-2-katli-mustakil-ev191m2-arsa-463" target="_blank" rel="noopener">İlanı Gör</a>
+                <a class="btn btn-teal btn-sm" href="https://wa.me/905418120145?text=Merhaba%2C%20%C4%B0lan%20No%20463%20(T%C3%BCrkali%20Denize%20S%C4%B1f%C4%B1r%20M%C3%BCstakil%20Ev)%20hakk%C4%B1nda%20g%C3%BCncel%20fiyat%20ve%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">Fiyat Sor</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guides & Social Video Showcase (Pure White Surface) -->
+    <section class="section section-alt" id="rehber">
+      <div class="container split-2">
+        <div class="panel panel-dark">
+          <span class="section-kicker" style="color:var(--brass);">Drone &amp; Reels Tanıtım</span>
+          <h3>Arsa ve Daireleri @caycumaemlak Videolarıyla İnceleyin</h3>
+          <p>
+            Mülk sahiplerimiz için fotoğraf, drone çekimi ve tanıtım videosu (Reels) hazırlıyor; arsa ve tarlalarda parsel sınırını doğrudan video üzerinde gösteriyoruz.
+          </p>
+          <p style="font-size:14px;color:var(--ink-on-dark-muted);">
+            İlanınız sitemizde, Instagram (@caycumaemlak), Facebook (caycumaemlak67) ve YouTube kanallarımızda eş zamanlı yayınlanır.
+          </p>
+          <div class="social-row">
+            <a class="social-btn" href="https://instagram.com/caycumaemlak" target="_blank" rel="noopener">Instagram · @caycumaemlak</a>
+            <a class="social-btn" href="https://www.youtube.com/channel/UC-6zb9-9bbEELLMAfrSe7Dw" target="_blank" rel="noopener">YouTube</a>
+            <a class="social-btn" href="https://www.facebook.com/caycumaemlak67" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <span class="section-kicker">Güncel Emlak Rehberleri (Aralık 2026)</span>
+          <h3>Alım-Satım Öncesi Doğru Bilgi</h3>
+          <div class="guide-list">
+            <a class="guide-item" href="https://www.caycumaemlak.com/hisseli-tapu-nedir-471" target="_blank" rel="noopener">
+              <div>
+                <div class="guide-date">26 Aralık 2026</div>
+                <div class="guide-title">Hisseli Tapu Nedir? Alım-Satımda Nelere Dikkat Edilir?</div>
+              </div>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="guide-item" href="https://www.caycumaemlak.com/sayfa/yazilar?konu=caycuma-satilik-daire-alirken-nelere-bakilir" target="_blank" rel="noopener">
+              <div>
+                <div class="guide-date">25 Aralık 2026</div>
+                <div class="guide-title">Çaycuma Satılık Daire Alırken Nelere Bakılır?</div>
+              </div>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="guide-item" href="https://www.caycumaemlak.com/tapuda-guvenli-odeme-sistemi-nedir-470" target="_blank" rel="noopener">
+              <div>
+                <div class="guide-date">24 Aralık 2026</div>
+                <div class="guide-title">Tapuda Güvenli Ödeme Sistemi Nedir?</div>
+              </div>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Work (Cool Limestone #F4F4F1) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Danışmanlık Yaklaşımımız</span>
+          <h2>Mülk Sahiplerine Ne Yapıyoruz?</h2>
+          <p class="section-desc">
+            Büyük şehir firması değiliz; burada yaşıyoruz. Hangi sokağın kış güneşi aldığını, hangi köy yolunun açık olduğunu ve hangi parselin imarlı olduğunu yerinde biliyoruz.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="step-num">1</span>
+            <h3>Ücretsiz Değer Tespiti</h3>
+            <p>Mülkünüzü yerinde inceler, bölgedeki gerçek satışlara göre gerçekçi fiyat öneririz.</p>
+          </article>
+          <article class="process-card">
+            <span class="step-num">2</span>
+            <h3>Drone &amp; Reels Tanıtım</h3>
+            <p>Fotoğraf, drone çekimi ve kısa tanıtım videosu ile parsel sınırlarını netleştiririz.</p>
+          </article>
+          <article class="process-card">
+            <span class="step-num">3</span>
+            <h3>Ciddi Alıcı Elemesi</h3>
+            <p>Telefonları biz karşılar, ciddi alıcıları ayırır ve yerinde gösterimleri bizzat yaparız.</p>
+          </article>
+          <article class="process-card">
+            <span class="step-num">4</span>
+            <h3>Tapu Güvenli Ödeme</h3>
+            <p>Tapu aşamalarını takip eder, ödemenin güvenle tamamlanması için Tapu Güvenli Ödeme öneririz.</p>
+          </article>
+        </div>
+
+        <div class="promises-bar" aria-label="Hizmet sözlerimiz">
+          <div class="promise-item">
+            <svg class="promise-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Hizmet bedelimizi işe başlamadan önce açıkça söyleriz; sürpriz masraf olmaz.</span>
+          </div>
+          <div class="promise-item">
+            <svg class="promise-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Mülkünüzü olduğundan farklı göstermeyiz; alıcıya da size de doğruyu söyleriz.</span>
+          </div>
+          <div class="promise-item">
+            <svg class="promise-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>İlanınızla ilgili gelişmeleri ve geri dönüşleri düzenli olarak size bildiririz.</span>
+          </div>
+          <div class="promise-item">
+            <svg class="promise-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>WhatsApp üzerinden gelen tüm danışma ve değerleme taleplerine aynı gün dönüş yaparız.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Office & Verified Credentials (Pure White Surface) -->
+    <section class="section section-alt" id="iletisim">
+      <div class="container">
+        <div class="office-card">
+          <div>
+            <span class="section-kicker" style="margin-bottom:6px;">Resmî Ofis Bilgileri</span>
+            <h2 style="margin-bottom:16px;">Çaycuma Merkez Ofisimiz</h2>
+            <div class="meta-list">
+              <div class="meta-row">
+                <span class="meta-k">İşletme &amp; Yetkili</span>
+                <span class="meta-v">Çaycuma Emlak · Turhan Karabulut (Yetki Belgesi No: 6700090)</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-k">Adres</span>
+                <span class="meta-v">Çay Mah. İnönü Meydanı No: 30C, Çaycuma / Zonguldak</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-k">Çalışma Saatleri</span>
+                <span class="meta-v">Hafta içi 09:30 – 18:00 · Cumartesi 10:00 – 16:30 · Pazar 11:00 – 16:00</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-k">Telefon &amp; E-posta</span>
+                <span class="meta-v">0 (541) 812 01 45 · turhan6700@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-cta-box">
+            <div>
+              <h3 style="margin-bottom:6px;">Yerinde Görüşme veya Hızlı Değerleme</h3>
+              <p style="font-size:14.5px;color:var(--ink-2);">
+                Evinizi, arsanızı ya da tarlanızı satmayı düşünüyorsanız tapu fotoğrafınızı veya konumunuzu paylaşmanız yeterli.
+              </p>
+            </div>
+            <div class="office-cta-stack">
+              <a class="btn btn-teal" href="https://wa.me/905418120145?text=Merhaba%2C%20m%C3%BClk%C3%BCm%C3%BC%20satmak%20istiyorum.%20%C3%9Ccretsiz%20de%C4%9Fer%20tespiti%20i%C3%A7in%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                WhatsApp'tan Yazın
+              </a>
+              <a class="btn btn-primary" href="tel:+905418120145">
+                Hemen Arayın · 0541 812 01 45
+              </a>
+              <a class="btn btn-outline" href="https://www.google.com/maps/place/%C3%87aycuma+Emlak/@41.4273244,32.0717864,17z/data=!3m1!4b1!4m6!3m5!1s0x409c83584bfebcc3:0x6c161056a32adf4b!8m2!3d41.4273244!4d32.0717864!16s%2Fg%2F11nxpyr7fs" target="_blank" rel="noopener">
+                Google Haritalar Yol Tarifi
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Çaycuma Emlak · Turhan Karabulut · Yetki Belgesi No: 6700090</span>
+      <span>Mobil-öncelikli vitrin önizlemesi · Resmî site: <a href="https://www.caycumaemlak.com/" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--ink);">caycumaemlak.com</a></span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-dock" role="region" aria-label="Hızlı iletişim çubuğu">
+    <a class="btn btn-dark-outline" href="tel:+905418120145">Ara</a>
+    <a class="btn btn-copper" href="#talep-olustur">Ücretsiz Değerleme</a>
+  </div>
+
+  <script>
+    (function () {
+      const state = {
+        mode: 'sell',
+        action: 'Satmak istiyorum',
+        ptype: 'Daire',
+        area: 'Çaycuma Merkez'
+      };
+
+      const tabSell = document.getElementById('tab-sell');
+      const tabBuy = document.getElementById('tab-buy');
+      const sellActionWrap = document.getElementById('sell-action-wrap');
+      const detailInput = document.getElementById('detail-input');
+      const timeSelect = document.getElementById('time-select');
+      const previewEl = document.getElementById('wa-preview-text');
+      const waSendBtn = document.getElementById('wa-send-btn');
+      const copyBtn = document.getElementById('copy-msg-btn');
+
+      function buildMessage() {
+        const detail = detailInput.value.trim();
+        const time = timeSelect.value;
+        if (state.mode === 'sell') {
+          const base = `Merhaba Turhan Bey, ${state.area} bölgesindeki ${state.ptype.toLowerCase()} mülkümü ${state.action.toLowerCase()}. Ücretsiz değer tespiti hakkında bilgi alabilir miyim?`;
+          const extra = detail ? ` Not: ${detail}.` : '';
+          return `${base}${extra} (${time})`;
+        }
+        const base = `Merhaba Turhan Bey, ${state.area} bölgesinde ${state.ptype.toLowerCase()} arıyorum. Uygun portföyleriniz hakkında bilgi alabilir miyim?`;
+        const extra = detail ? ` Kriterim: ${detail}.` : '';
+        return `${base}${extra} (${time})`;
+      }
+
+      function syncWidget() {
+        const msg = buildMessage();
+        previewEl.textContent = msg;
+        waSendBtn.href = `https://wa.me/905418120145?text=${encodeURIComponent(msg)}`;
+      }
+
+      function setMode(mode) {
+        state.mode = mode;
+        const isSell = mode === 'sell';
+        tabSell.setAttribute('aria-selected', String(isSell));
+        tabBuy.setAttribute('aria-selected', String(!isSell));
+        sellActionWrap.hidden = !isSell;
+        detailInput.placeholder = isSell
+          ? 'Örn: 2+1, 95 m² / parsel'
+          : 'Örn: 2+1, bütçe aralığı';
+        syncWidget();
+      }
+
+      tabSell.addEventListener('click', () => setMode('sell'));
+      tabBuy.addEventListener('click', () => setMode('buy'));
+
+      document.querySelectorAll('.chip-group[data-group]').forEach((group) => {
+        const key = group.getAttribute('data-group');
+        group.querySelectorAll('.chip').forEach((chip) => {
+          chip.addEventListener('click', () => {
+            group.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', 'false'));
+            chip.setAttribute('aria-pressed', 'true');
+            state[key] = chip.getAttribute('data-val');
+            syncWidget();
+          });
+        });
+      });
+
+      detailInput.addEventListener('input', syncWidget);
+      timeSelect.addEventListener('change', syncWidget);
+
+      copyBtn.addEventListener('click', async () => {
+        const msg = buildMessage();
+        try {
+          await navigator.clipboard.writeText(msg);
+          copyBtn.textContent = 'Kopyalandı';
+          setTimeout(() => { copyBtn.textContent = 'Kopyala'; }, 1800);
+        } catch {
+          copyBtn.textContent = 'Seçip kopyalayın';
+          setTimeout(() => { copyBtn.textContent = 'Kopyala'; }, 1800);
+        }
+      });
+
+      // Portfolio Filter
+      const filterBtns = document.querySelectorAll('.cat-bar .chip');
+      const cards = document.querySelectorAll('#listings-grid .listing-card');
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-filter');
+          filterBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+          btn.setAttribute('aria-pressed', 'true');
+          cards.forEach((card) => {
+            const cats = (card.getAttribute('data-cat') || '').split(' ');
+            card.hidden = target !== 'all' && !cats.includes(target);
+          });
+        });
+      });
+
+      syncWidget();
+    })();
+  </script>
+</body>
+</html>
