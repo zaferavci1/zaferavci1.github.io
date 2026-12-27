@@ -1,0 +1,1670 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D1117" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0D1117" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Dynobil Çaycuma Oto Ekspertiz | TSE Onaylı Bağımsız Test Merkezi (67-04)</title>
+  <meta name="description" content="Çaycuma İstasyon Mahallesi'nde TSE onaylı cihazlarla dyno motor testi, CS motor conta testi, kaporta-boya analizi ve tarafsız oto ekspertiz raporu. Tel: 0545 602 35 55." />
+  <style>
+    :root {
+      --asphalt: #0D1117;
+      --asphalt-elev: #161B22;
+      --asphalt-border: #262E3B;
+      --steel-bg: #F1F5F9;
+      --steel-surface: #FFFFFF;
+      --steel-border: #CBD5E1;
+      --text-light: #F8FAFC;
+      --text-muted-dark: #94A3B8;
+      --text-dark: #0D1117;
+      --text-body: #334155;
+      --safety-yellow: #FACC15;
+      --safety-yellow-hover: #EAB308;
+      --signal-red: #DC2626;
+      --signal-red-soft: rgba(220, 38, 38, 0.14);
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+      --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-tap-highlight-color: transparent;
+      -webkit-text-size-adjust: 100%;
+      overscroll-behavior: none;
+      scroll-behavior: smooth;
+      font-family: var(--font-sans);
+      background-color: var(--asphalt);
+      color: var(--text-dark);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--steel-bg);
+      color: var(--text-dark);
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    button, a, [role="button"], .chip, .pkg-tab, .filter-btn {
+      touch-action: manipulation;
+    }
+
+    button, [role="button"], .chip, .pkg-tab, .filter-btn {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    input, textarea, select {
+      font-size: 16px;
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding-left: max(16px, env(safe-area-inset-left, 16px));
+      padding-right: max(16px, env(safe-area-inset-right, 16px));
+    }
+
+    /* Top Telemetry Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(13, 17, 23, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--asphalt-border);
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 62px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      height: 34px;
+      padding: 0 9px;
+      border-radius: var(--radius-sm);
+      background: var(--safety-yellow);
+      color: var(--asphalt);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 900;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      letter-spacing: -0.03em;
+      white-space: nowrap;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      color: var(--text-light);
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      color: var(--text-muted-dark);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .desktop-nav a {
+      color: var(--text-muted-dark);
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 150ms var(--ease-out);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .desktop-nav a:hover {
+        color: var(--safety-yellow);
+      }
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 1;
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), color 150ms var(--ease-out);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--safety-yellow);
+      color: var(--asphalt);
+      border-color: var(--safety-yellow);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-primary:hover {
+        background: var(--safety-yellow-hover);
+        border-color: var(--safety-yellow-hover);
+      }
+    }
+
+    .btn-outline-light {
+      background: var(--asphalt-elev);
+      color: var(--text-light);
+      border-color: var(--asphalt-border);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-outline-light:hover {
+        border-color: var(--safety-yellow);
+        color: var(--safety-yellow);
+      }
+    }
+
+    .btn-outline-dark {
+      background: var(--steel-surface);
+      color: var(--asphalt);
+      border-color: var(--steel-border);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-outline-dark:hover {
+        border-color: var(--asphalt);
+        background: #E2E8F0;
+      }
+    }
+
+    .header-phone-btn {
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+    }
+
+    .header-cta-desktop {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .desktop-nav {
+        display: flex;
+      }
+      .header-cta-desktop {
+        display: inline-flex;
+      }
+    }
+
+    /* Hero Section: Industrial Asphalt & Safety Grid */
+    .hero {
+      background-color: var(--asphalt);
+      background-image:
+        linear-gradient(to right, rgba(250, 204, 21, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(250, 204, 21, 0.045) 1px, transparent 1px);
+      background-size: 32px 32px;
+      color: var(--text-light);
+      padding: 28px 0 40px;
+      border-bottom: 3px solid var(--safety-yellow);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        min-height: min(640px, 84svh);
+        display: flex;
+        align-items: center;
+        padding: 48px 0 56px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 36px;
+      }
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--asphalt-elev);
+      border: 1px solid var(--asphalt-border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-light);
+      margin-bottom: 16px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--signal-red);
+      box-shadow: 0 0 0 3px var(--signal-red-soft);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 5vw, 46px);
+      line-height: 1.08;
+      font-weight: 850;
+      letter-spacing: -0.025em;
+      color: var(--text-light);
+    }
+
+    .highlight-yellow {
+      color: var(--safety-yellow);
+    }
+
+    .hero-lead {
+      margin: 0 0 22px;
+      color: #CBD5E1;
+      font-size: 16px;
+      max-width: 56ch;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta-row .btn {
+      padding: 14px 20px;
+      font-size: 15px;
+      min-height: 48px;
+    }
+
+    @media (max-width: 520px) {
+      .hero-cta-row .btn {
+        width: 100%;
+      }
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .trust-strip {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .trust-stat {
+      background: var(--asphalt-elev);
+      border: 1px solid var(--asphalt-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .trust-val {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--safety-yellow);
+      line-height: 1.2;
+    }
+
+    .trust-val.red-accent {
+      color: #F87171;
+    }
+
+    .trust-lbl {
+      font-size: 12px;
+      color: var(--text-muted-dark);
+      margin-top: 2px;
+    }
+
+    /* Telemetry Diagnostic Card in Hero */
+    .telemetry-card {
+      background: var(--asphalt-elev);
+      border: 1px solid var(--asphalt-border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .telemetry-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--asphalt-border);
+      margin-bottom: 14px;
+    }
+
+    .telemetry-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--safety-yellow);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .badge-red {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--signal-red);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .schematic-box {
+      background: #0B0F14;
+      border: 1px solid var(--asphalt-border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 14px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .schematic-svg {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .bay-specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .bay-spec {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--asphalt-border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+    }
+
+    .bay-spec-k {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      letter-spacing: 0.04em;
+    }
+
+    .bay-spec-v {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-light);
+      margin-top: 2px;
+    }
+
+    .telemetry-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted-dark);
+      font-family: var(--font-mono);
+    }
+
+    /* Sections on Cold Steel Light Surface */
+    .section {
+      padding: 44px 0;
+    }
+
+    .section-white {
+      background: var(--steel-surface);
+      border-top: 1px solid var(--steel-border);
+      border-bottom: 1px solid var(--steel-border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--signal-red);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(22px, 3.2vw, 30px);
+      line-height: 1.18;
+      font-weight: 850;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--text-body);
+      font-size: 15px;
+      max-width: 66ch;
+    }
+
+    /* Filter Chips (horizontal snap on mobile) */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      touch-action: pan-y;
+    }
+
+    .filter-bar::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .filter-btn {
+      scroll-snap-align: start;
+      flex-shrink: 0;
+      background: var(--steel-surface);
+      color: var(--text-dark);
+      border: 1px solid var(--steel-border);
+      border-radius: 999px;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 150ms var(--ease-out), color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+    }
+
+    .filter-btn:active {
+      transform: scale(0.97);
+    }
+
+    .filter-btn.is-active {
+      background: var(--asphalt);
+      color: var(--safety-yellow);
+      border-color: var(--asphalt);
+    }
+
+    /* 12-Point Test Grid */
+    .tests-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .tests-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 960px) {
+      .tests-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .test-card {
+      background: var(--steel-surface);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .test-card[hidden] {
+      display: none;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .test-card:hover {
+        border-color: var(--asphalt);
+        transform: translateY(-2px);
+      }
+    }
+
+    .test-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .test-code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      background: var(--asphalt);
+      color: var(--safety-yellow);
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .test-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--signal-red);
+    }
+
+    .test-name {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .test-summary {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    /* CS Motor Test Feature Strip */
+    .cs-banner {
+      margin-top: 24px;
+      background: var(--asphalt);
+      color: var(--text-light);
+      border-radius: var(--radius-lg);
+      border-left: 5px solid var(--signal-red);
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+
+    @media (min-width: 820px) {
+      .cs-banner {
+        grid-template-columns: 1.4fr 0.6fr;
+        padding: 24px 28px;
+      }
+    }
+
+    .cs-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--signal-red);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .cs-banner h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      color: var(--text-light);
+    }
+
+    .cs-banner p {
+      margin: 0;
+      font-size: 14px;
+      color: #CBD5E1;
+    }
+
+    .cs-action {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* Packages Section */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 860px) {
+      .packages-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .pkg-card {
+      background: var(--steel-bg);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .pkg-card.is-featured {
+      background: var(--asphalt);
+      color: var(--text-light);
+      border: 2px solid var(--safety-yellow);
+    }
+
+    .pkg-tier {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--signal-red);
+    }
+
+    .pkg-card.is-featured .pkg-tier {
+      color: var(--safety-yellow);
+    }
+
+    .pkg-title {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 850;
+    }
+
+    .pkg-price-box {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(148, 163, 184, 0.14);
+      border: 1px dashed var(--steel-border);
+    }
+
+    .pkg-card.is-featured .pkg-price-box {
+      background: rgba(250, 204, 21, 0.08);
+      border-color: rgba(250, 204, 21, 0.4);
+    }
+
+    .pkg-price-val {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .pkg-price-note {
+      font-size: 12px;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .pkg-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.5px;
+      flex: 1;
+    }
+
+    .pkg-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .check-ic {
+      color: var(--asphalt);
+      background: var(--safety-yellow);
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      display: grid;
+      place-items: center;
+      font-size: 11px;
+      font-weight: 900;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .pkg-notice {
+      margin-top: 16px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      color: #78350F;
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+
+    /* Reviews Section */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .review-card {
+      background: var(--steel-surface);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .review-stars {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 800;
+      color: #B45309;
+    }
+
+    .review-quote {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-body);
+      flex: 1;
+    }
+
+    .review-meta {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-dark);
+      border-top: 1px solid var(--steel-border);
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Booking & Map Section */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .booking-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 28px;
+      }
+    }
+
+    .panel-dark {
+      background: var(--asphalt);
+      color: var(--text-light);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      border: 1px solid var(--asphalt-border);
+    }
+
+    .panel-light {
+      background: var(--steel-bg);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--safety-yellow);
+      margin-bottom: 8px;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: var(--asphalt-elev);
+      color: var(--text-light);
+      border: 1px solid var(--asphalt-border);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), color 140ms var(--ease-out);
+    }
+
+    .chip:active {
+      transform: scale(0.97);
+    }
+
+    .chip.is-selected {
+      background: var(--safety-yellow);
+      color: var(--asphalt);
+      border-color: var(--safety-yellow);
+      font-weight: 800;
+    }
+
+    .text-input {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--asphalt-border);
+      background: var(--asphalt-elev);
+      color: var(--text-light);
+      font-size: 16px;
+    }
+
+    .text-input::placeholder {
+      color: var(--text-muted-dark);
+    }
+
+    .text-input:focus {
+      outline: 2px solid var(--safety-yellow);
+      outline-offset: 1px;
+    }
+
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--steel-border);
+    }
+
+    .info-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .info-k {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--signal-red);
+    }
+
+    .info-v {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .hours-table td {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--steel-border);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-weight: 700;
+    }
+
+    .form-feedback {
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-family: var(--font-mono);
+      color: var(--safety-yellow);
+      min-height: 18px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--asphalt);
+      color: var(--text-muted-dark);
+      padding: 28px 0 32px;
+      border-top: 1px solid var(--asphalt-border);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: rgba(13, 17, 23, 0.98);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid var(--asphalt-border);
+      padding: 10px max(12px, env(safe-area-inset-right, 12px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 12px));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mobile-dock .btn {
+      min-height: 46px;
+      font-size: 14px;
+      padding: 10px 12px;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-dock {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .btn, .test-card, .chip, .filter-btn {
+        transition: opacity 150ms ease;
+      }
+      .btn:active, .chip:active, .filter-btn:active {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#ust" class="brand" aria-label="Dynobil Çaycuma Oto Ekspertiz">
+        <span class="brand-mark">67-04</span>
+        <span class="brand-text">
+          <span class="brand-name">DYNOBİL ÇAYCUMA</span>
+          <span class="brand-sub">TSE Oto Ekspertiz</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Bölümler">
+        <a href="#testler">Test İstasyonları</a>
+        <a href="#paketler">Paketler</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#randevu">Randevu &amp; Konum</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+905456023555" class="btn btn-outline-light header-phone-btn" aria-label="0545 602 35 55 Ara">
+          0545 602 35 55
+        </a>
+        <a href="#randevu" class="btn btn-primary header-cta-desktop">
+          Randevu Oluştur
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="ust">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>İstasyon Mah. Çaycuma &bull; Şube Kodu: 67-04</span>
+          </div>
+
+          <h1>
+            Araç Almadan Önce <span class="highlight-yellow">Şansa Bırakmayın.</span><br />
+            TSE Onaylı Net Rapor.
+          </h1>
+
+          <p class="hero-lead">
+            Dynobil Çaycuma şubesinde (Yetkili: Yetkin Öztop) dinamometre performans testi, 10 dakikalık CS Motor conta kaçak testi, kaporta-boya ve OBD elektronik kontrolleri tek merkezde şeffaf biçimde raporlanır.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#randevu" class="btn btn-primary">
+              WhatsApp Hızlı Randevu
+            </a>
+            <a href="tel:+905456023555" class="btn btn-outline-light">
+              Hemen Ara: 0545 602 35 55
+            </a>
+          </div>
+
+          <div class="trust-strip" aria-label="Şube Doğrulama Özeti">
+            <div class="trust-stat">
+              <div class="trust-val">4.9 / 5.0</div>
+              <div class="trust-lbl">107 Google Yorumu</div>
+            </div>
+            <div class="trust-stat">
+              <div class="trust-val">TSE / HYB</div>
+              <div class="trust-lbl">Onaylı Test Cihazları</div>
+            </div>
+            <div class="trust-stat">
+              <div class="trust-val red-accent">10 DK</div>
+              <div class="trust-lbl">CS Motor Conta Testi</div>
+            </div>
+            <div class="trust-stat">
+              <div class="trust-val">7 GÜN</div>
+              <div class="trust-lbl">Pazar 10:00–16:00 Açık</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="telemetry-card" aria-label="Teknik Kontrol İstasyonu Özeti">
+          <div class="telemetry-head">
+            <span class="telemetry-title">TEST HATTI // 67-04</span>
+            <span class="badge-red">4x2 &amp; 4x4 HAZIR</span>
+          </div>
+
+          <div class="schematic-box">
+            <svg class="schematic-svg" viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Araç şase, motor, fren ve kaporta kontrol noktaları şeması">
+              <rect x="8" y="8" width="344" height="154" rx="8" fill="#0D1117" stroke="#262E3B" />
+              <line x1="20" y1="85" x2="340" y2="85" stroke="#1E293B" stroke-dasharray="4 4" />
+              <line x1="115" y1="20" x2="115" y2="150" stroke="#1E293B" stroke-dasharray="4 4" />
+              <line x1="245" y1="20" x2="245" y2="150" stroke="#1E293B" stroke-dasharray="4 4" />
+              <!-- Vehicle Top-Down Technical Silhouette -->
+              <rect x="78" y="42" width="204" height="86" rx="22" fill="#161B22" stroke="#FACC15" stroke-width="2" />
+              <rect x="132" y="54" width="96" height="62" rx="10" fill="#0D1117" stroke="#475569" stroke-width="1.5" />
+              <!-- Wheels -->
+              <rect x="96" y="34" width="34" height="10" rx="3" fill="#FACC15" />
+              <rect x="230" y="34" width="34" height="10" rx="3" fill="#FACC15" />
+              <rect x="96" y="126" width="34" height="10" rx="3" fill="#FACC15" />
+              <rect x="230" y="126" width="34" height="10" rx="3" fill="#FACC15" />
+              <!-- Sensor Callouts -->
+              <circle cx="102" cy="85" r="7" fill="#DC2626" />
+              <circle cx="180" cy="85" r="6" fill="#FACC15" />
+              <circle cx="258" cy="85" r="6" fill="#FACC15" />
+              <text x="22" y="28" fill="#94A3B8" font-family="monospace" font-size="10">DYNO + CS CONTA</text>
+              <text x="22" y="152" fill="#94A3B8" font-family="monospace" font-size="10">FREN / YANAL KAYMA</text>
+              <text x="226" y="28" fill="#FACC15" font-family="monospace" font-size="10">BOYA / ŞASE / PODYE</text>
+              <text x="236" y="152" fill="#F87171" font-family="monospace" font-size="10">OBD / ECU ARIZA</text>
+            </svg>
+
+            <div class="bay-specs">
+              <div class="bay-spec">
+                <div class="bay-spec-k">Motor &amp; Şanzıman</div>
+                <div class="bay-spec-v">Dyno Beygir &amp; Tork</div>
+              </div>
+              <div class="bay-spec">
+                <div class="bay-spec-k">Kaporta &amp; Şase</div>
+                <div class="bay-spec-v">Podye, Direk, Tavan</div>
+              </div>
+              <div class="bay-spec">
+                <div class="bay-spec-k">Alt Mekanik</div>
+                <div class="bay-spec-v">Fren, Süspansiyon, Kaçak</div>
+              </div>
+              <div class="bay-spec">
+                <div class="bay-spec-k">Teslimat</div>
+                <div class="bay-spec-v">Yazılı &amp; Anlatımlı Rapor</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="telemetry-footer">
+            <span>Pzt–Cmt 08:00–19:30</span>
+            <span>Pazar 10:00–16:00</span>
+            <a href="https://maps.app.goo.gl/vBcFJyqpcC6aZzXj6" target="_blank" rel="noopener noreferrer" style="color: var(--safety-yellow); text-decoration: underline;">Yol Tarifi Al &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="testler" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">12 Nokta Teknik Muayene</span>
+          <h2 class="section-title">Şubede Uygulanan Ekspertiz İstasyonları</h2>
+          <p class="section-desc">
+            İkinci el araç alım-satımında sürpriz masraf yaşamamanız için TSE onaylı cihazlarla uygulanan temel ve ileri kontroller.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Test Kategorisi Filtresi">
+          <button type="button" class="filter-btn is-active" data-filter="all">Tümü (12)</button>
+          <button type="button" class="filter-btn" data-filter="motor">Motor &amp; Dyno</button>
+          <button type="button" class="filter-btn" data-filter="kaporta">Kaporta &amp; Şase</button>
+          <button type="button" class="filter-btn" data-filter="mekanik">Fren &amp; Alt Takım</button>
+          <button type="button" class="filter-btn" data-filter="elektronik">Elektronik &amp; Rapor</button>
+        </div>
+
+        <div class="tests-grid" id="testsGrid">
+          <article class="test-card" data-cat="motor">
+            <div class="test-card-top">
+              <span class="test-code">T-01</span>
+              <span class="test-tag">DYNO</span>
+            </div>
+            <h3 class="test-name">Dinamometre (Motor Performans) Testi</h3>
+            <p class="test-summary">Önden, arkadan çekişli ve 4x4 araçlarda beygir gücü, tork, kayıp güç ve turbo değerleri grafikle ölçülür.</p>
+          </article>
+
+          <article class="test-card" data-cat="motor">
+            <div class="test-card-top">
+              <span class="test-code">T-02</span>
+              <span class="test-tag">10 DK TEST</span>
+            </div>
+            <h3 class="test-name">CS Motor Conta &amp; Blok Kaçak Testi</h3>
+            <p class="test-summary">Motoru açmadan silindir kapak conta yanığı ve blok kaçaklarını 10 dakika içinde kimyasal tepkiyle tespit eder.</p>
+          </article>
+
+          <article class="test-card" data-cat="kaporta">
+            <div class="test-card-top">
+              <span class="test-code">T-03</span>
+              <span class="test-tag">MİKRON ANALİZ</span>
+            </div>
+            <h3 class="test-name">Kaporta &amp; Boya Analizi</h3>
+            <p class="test-summary">Çamurluk, kapılar, tavan, bagaj ve kaputta değişen, boya, lokal işlem ve sök-tak kontrolleri yapılır.</p>
+          </article>
+
+          <article class="test-card" data-cat="kaporta">
+            <div class="test-card-top">
+              <span class="test-code">T-04</span>
+              <span class="test-tag">KRİTİK HAT</span>
+            </div>
+            <h3 class="test-name">Şase, Podye, Direk &amp; Havuz Sacı</h3>
+            <p class="test-summary">Ön/arka panel, tampon traversleri, direkler ve havuz sacı yapısal hasarlara karşı incelenir.</p>
+          </article>
+
+          <article class="test-card" data-cat="mekanik">
+            <div class="test-card-top">
+              <span class="test-code">T-05</span>
+              <span class="test-tag">GÜVENLİK</span>
+            </div>
+            <h3 class="test-name">Fren &amp; El Freni Testi</h3>
+            <p class="test-summary">Ön/arka aks fren tutma kuvvetleri, sağ-sol sapma dengesi ve el freni verimliliği ölçülür.</p>
+          </article>
+
+          <article class="test-card" data-cat="mekanik">
+            <div class="test-card-top">
+              <span class="test-code">T-06</span>
+              <span class="test-tag">YOL TUTUŞ</span>
+            </div>
+            <h3 class="test-name">Süspansiyon &amp; Yanal Kayma Testleri</h3>
+            <p class="test-summary">Amortisör performans yüzdeleri ve tekerleklerin metre başı yanal kayma değerleri test edilir.</p>
+          </article>
+
+          <article class="test-card" data-cat="mekanik">
+            <div class="test-card-top">
+              <span class="test-code">T-07</span>
+              <span class="test-tag">LİFT KONTROL</span>
+            </div>
+            <h3 class="test-name">Araç Altı Mekanik &amp; Sıvı Kaçağı</h3>
+            <p class="test-summary">Motor-şanzıman yağ kaçakları, diferansiyel, akslar, rotlar, salıncaklar ve egzoz hattı incelenir.</p>
+          </article>
+
+          <article class="test-card" data-cat="motor">
+            <div class="test-card-top">
+              <span class="test-code">T-08</span>
+              <span class="test-tag">MOTOR İÇİ</span>
+            </div>
+            <h3 class="test-name">Soğutma, Radyatör &amp; Kayış Kontrolü</h3>
+            <p class="test-summary">Antifriz yoğunluğu, radyatör, görünen kayışlar, motor kablo tesisatı ve izolasyon durumu denetlenir.</p>
+          </article>
+
+          <article class="test-card" data-cat="elektronik">
+            <div class="test-card-top">
+              <span class="test-code">T-09</span>
+              <span class="test-tag">OBD / ECU</span>
+            </div>
+            <h3 class="test-name">Elektronik Arıza Tespiti &amp; Akü Testi</h3>
+            <p class="test-summary">Araç beyni (ECU) geçmiş ve aktif hata kodları, airbag/ABS modülleri ve akü şarj sağlığı okunur.</p>
+          </article>
+
+          <article class="test-card" data-cat="kaporta">
+            <div class="test-card-top">
+              <span class="test-code">T-10</span>
+              <span class="test-tag">KONDİSYON</span>
+            </div>
+            <h3 class="test-name">Araç İçi &amp; Dışı Kondisyon Kontrolü</h3>
+            <p class="test-summary">Koltuk, döşeme, klima, cam/ayna mekanizmaları, lastik diş durumu ve dış aksam eksikleri not edilir.</p>
+          </article>
+
+          <article class="test-card" data-cat="elektronik">
+            <div class="test-card-top">
+              <span class="test-code">T-11</span>
+              <span class="test-tag">SORGULAMA</span>
+            </div>
+            <h3 class="test-name">Hasar Kaydı, Muayene &amp; KM Kontrolü</h3>
+            <p class="test-summary">Paket kapsamına göre tramer hasar geçmişi, muayene verileri ve kilometre tutarlılığı karşılaştırılır.</p>
+          </article>
+
+          <article class="test-card" data-cat="elektronik">
+            <div class="test-card-top">
+              <span class="test-code">T-12</span>
+              <span class="test-tag">BELGELİ</span>
+            </div>
+            <h3 class="test-name">Detaylı Yazılı &amp; Sözlü Uzman Sunumu</h3>
+            <p class="test-summary">Tüm ölçüm çıktıları alıcı ve satıcıya anlaşılır dille tek tek açıklanır, görselli rapor teslim edilir.</p>
+          </article>
+        </div>
+
+        <div class="cs-banner">
+          <div>
+            <span class="cs-badge">SÜRPRİZ MOTOR MASRAFINA KARŞI</span>
+            <h3>Yetkili CS Motor Test Merkezi — 10 Dakikada Conta Kaçağı Tespiti</h3>
+            <p>
+              Silindir kapak conta yanıkları ve motor bloğu kaçakları geleneksel yöntemlerde ancak ileri aşamada anlaşılabilir. CS Motor Test uygulamasıyla motoru sökmeden erken seviye kaçaklar dahi 10 dakikada tespit edilir.
+            </p>
+          </div>
+          <div class="cs-action">
+            <a href="#randevu" class="btn btn-primary" onclick="selectPkgPreset('CS Motor Test / Tekil Kontrol')">
+              CS Motor Test Randevusu
+            </a>
+            <a href="tel:+905456023555" class="btn btn-outline-light">
+              Bilgi Al: 0545 602 35 55
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paketler" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Kurumsal Paket Yapısı</span>
+          <h2 class="section-title">İhtiyaca Göre Ekspertiz Paketleri</h2>
+          <p class="section-desc">
+            Aşağıdaki kapsamlar Dynobil kurumsal paket standartlarına dayanır. Şehir ve araç sınıfına (4x2, 4x4, hafif ticari) göre güncel Çaycuma şube fiyatını tek dokunuşla teyit edebilirsiniz.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="pkg-card">
+            <div>
+              <div class="pkg-tier">Temel Kaporta &amp; Alt Kontrol</div>
+              <h3 class="pkg-title">Standart Paket</h3>
+            </div>
+            <div class="pkg-price-box">
+              <div class="pkg-price-val">6.500 TL <span style="font-size:12px; font-weight:600;">(Genel Tarife)</span></div>
+              <div class="pkg-price-note">Dynobil kurumsal öngörülen 4x2 liste referansı; şube kampanyaları için arayınız.</div>
+            </div>
+            <ul class="pkg-list">
+              <li><span class="check-ic">&#10003;</span><span>Hasar Kaydı Sorgulama</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Kaporta, Boya, Şase, Direk &amp; Podye Kontrolleri</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Araç Altı Sıvı Kaçağı Kontrolleri</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Alt Mekanik Kontroller</span></li>
+              <li><span class="check-ic">&#10003;</span><span>7/24 Çağrı Alımı &amp; Homer Bireysel Asistan</span></li>
+            </ul>
+            <a href="#randevu" class="btn btn-outline-dark" onclick="selectPkgPreset('Standart Paket')">
+              Standart Paket Seç
+            </a>
+          </article>
+
+          <article class="pkg-card is-featured">
+            <div>
+              <div class="pkg-tier">En Çok Tercih Edilen</div>
+              <h3 class="pkg-title">Plus Paket</h3>
+            </div>
+            <div class="pkg-price-box">
+              <div class="pkg-price-val">8.500 TL <span style="font-size:12px; font-weight:600;">(Genel Tarife)</span></div>
+              <div class="pkg-price-note">Dinamometre + OBD + Fren/Süspansiyon dahil tam denetim.</div>
+            </div>
+            <ul class="pkg-list">
+              <li><span class="check-ic">&#10003;</span><span>Standart Paket'teki Tüm Kontroller</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Dinamometre Motor Performans Testi</span></li>
+              <li><span class="check-ic">&#10003;</span><span>ECU / OBD Elektronik Arıza Tespiti</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Fren, Süspansiyon &amp; Yanal Kayma Testi</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Motor &amp; Şanzıman Mekanik Kontrolleri</span></li>
+            </ul>
+            <a href="#randevu" class="btn btn-primary" onclick="selectPkgPreset('Plus Paket')">
+              Plus Paket ile Randevu Al
+            </a>
+          </article>
+
+          <article class="pkg-card">
+            <div>
+              <div class="pkg-tier">Üst Düzey Güvence</div>
+              <h3 class="pkg-title">Pro Paket</h3>
+            </div>
+            <div class="pkg-price-box">
+              <div class="pkg-price-val">11.500 TL <span style="font-size:12px; font-weight:600;">(Genel Tarife)</span></div>
+              <div class="pkg-price-note">Yanma odası kaçak testi, muayene/KM ve yol arkadaşı dahil.</div>
+            </div>
+            <ul class="pkg-list">
+              <li><span class="check-ic">&#10003;</span><span>Plus Paket'teki Tüm Kontroller</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Yanma Odası Kaçak Testi</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Araç Muayene ve KM Sorgulama</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Homer Yol Arkadaşı Paketi</span></li>
+              <li><span class="check-ic">&#10003;</span><span>Detaylı Yazılı &amp; Görselli Rapor Teslimi</span></li>
+            </ul>
+            <a href="#randevu" class="btn btn-outline-dark" onclick="selectPkgPreset('Pro Paket')">
+              Pro Paket Seç
+            </a>
+          </article>
+        </div>
+
+        <div class="pkg-notice">
+          <strong>Şeffaf Fiyat Notu:</strong> Yukarıdaki 6.500 TL / 8.500 TL / 11.500 TL rakamları Dynobil genel öngörülen 4x2 binek liste fiyatıdır. Resmi Çaycuma bayi sayfasında ayrıca <em>"2.250 TL'den başlayan paket seçenekleri"</em> notu yer alır; aracınıza özel net Çaycuma şube fiyatını <a href="tel:+905456023555" style="text-decoration: underline; font-weight: 700;">0545 602 35 55</a> üzerinden teyit edebilirsiniz.
+        </div>
+      </div>
+    </section>
+
+    <section id="yorumlar" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Doğrulanmış Müşteri Deneyimi</span>
+          <h2 class="section-title">Google'da 4.9 / 5.0 Puan (107 Değerlendirme)</h2>
+          <p class="section-desc">
+            Şehir dışından araç almaya gelenlerden yıllar sonra aracını tekrar satarken kontrol ettirenlere kadar 2026 yılı doğrulanmış müşteri yorumlarından öne çıkan notlar.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">5.0 / 5.0 &bull; GOOGLE YORUMU (2026)</div>
+            <p class="review-quote">
+              "2021 yılında aracımı alırken ekspertiz yaptırmıştım. 2026 yılında satarken başka firma farklı rapor çıkarttı. Aracı Yetkin ustaya tekrar getirdim, ücretsiz kontrol edip önceki raporun arkasında durdu."
+            </p>
+            <div class="review-meta">
+              <span>Çetin Karakök</span>
+              <span>Tecrübelerim / Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">5.0 / 5.0 &bull; GOOGLE YORUMU (2026)</div>
+            <p class="review-quote">
+              "Denizli'den gelmiştik, bu çevredeki tüm oto ekspertizlerin yorumlarına bakarak tercih ettik. Gerçekten işinin ehli bir işletme, tüm detayları güven verici şekilde incelediler."
+            </p>
+            <div class="review-meta">
+              <span>Beyza Korkmaz</span>
+              <span>Şehir Dışı Araç Alımı</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">5.0 / 5.0 &bull; GOOGLE YORUMU (2026)</div>
+            <p class="review-quote">
+              "Aracımı ilana koymadan önce ekspertiz yaptırmak için gittim. En ince ayrıntısına kadar alıcıymışım gibi anlattılar. Güler yüzlü ve şeffaf bir ekip."
+            </p>
+            <div class="review-meta">
+              <span>Enes Başkan</span>
+              <span>Satış Öncesi Kontrol</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="randevu" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Tek Dokunuşla Ön Bilgi</span>
+          <h2 class="section-title">Hızlı WhatsApp Randevu &amp; Şube Konumu</h2>
+          <p class="section-desc">
+            Araç tipi ve istediğiniz paketi seçin; mesajınız doğrudan Çaycuma şubesi WhatsApp hattına (0545 602 35 55) hazır gitsin.
+          </p>
+        </div>
+
+        <div class="booking-grid">
+          <form class="panel-dark" id="bookingForm" onsubmit="return sendWhatsAppBooking(event)">
+            <div class="field-group">
+              <span class="field-label">1. Araç Sınıfı</span>
+              <div class="chip-row" data-group="vehicle">
+                <button type="button" class="chip is-selected" data-value="4x2 Binek">4x2 Binek</button>
+                <button type="button" class="chip" data-value="SUV / 4x4">SUV / 4x4</button>
+                <button type="button" class="chip" data-value="Hafif Ticari">Hafif Ticari</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Tercih Edilen Paket / Kontrol</span>
+              <div class="chip-row" data-group="pkg" id="pkgChips">
+                <button type="button" class="chip" data-value="Standart Paket">Standart</button>
+                <button type="button" class="chip is-selected" data-value="Plus Paket">Plus</button>
+                <button type="button" class="chip" data-value="Pro Paket">Pro</button>
+                <button type="button" class="chip" data-value="CS Motor Test / Tekil Kontrol">CS Motor Test</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">3. Zaman Tercihi</span>
+              <div class="chip-row" data-group="timing">
+                <button type="button" class="chip is-selected" data-value="Bugün içinde">Bugün</button>
+                <button type="button" class="chip" data-value="Yarın">Yarın</button>
+                <button type="button" class="chip" data-value="Hafta sonu">Hafta Sonu</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="carModel" class="field-label">4. Araç Marka / Model / Yıl (İsteğe Bağlı)</label>
+              <input id="carModel" type="text" class="text-input" placeholder="Örn: 2020 Renault Megane / Fiat Egea" enterkeyhint="send" />
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; min-height: 50px; font-size: 15px;">
+              WhatsApp ile Randevu Gönder (0545 602 35 55)
+            </button>
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="panel-light">
+            <div class="info-row">
+              <span class="info-k">Şube Yetkilisi &amp; Bayi Kodu</span>
+              <span class="info-v">Yetkin Öztop &bull; Dynobil Çaycuma (67-04)</span>
+            </div>
+
+            <div class="info-row">
+              <span class="info-k">Doğrulanmış Adres</span>
+              <span class="info-v">İstasyon Mah., İskele Cd., Fetih Sk. No:18/A, Çaycuma / Zonguldak</span>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
+                <a href="https://maps.app.goo.gl/vBcFJyqpcC6aZzXj6" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+                  Google Haritalar'da Aç
+                </a>
+                <a href="tel:+905456023555" class="btn btn-primary">
+                  Ara: 0545 602 35 55
+                </a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-k">Çalışma Saatleri (Haftanın 7 Günü)</span>
+              <table class="hours-table" aria-label="Çalışma Saatleri">
+                <tbody>
+                  <tr><td>Pazartesi – Cumartesi</td><td>08:00 – 19:30</td></tr>
+                  <tr><td>Pazar</td><td>10:00 – 16:00</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--text-light);">Dynobil Oto Ekspertiz Çaycuma (Şube 67-04)</strong><br />
+        <span>İstasyon Mah. İskele Cd. Fetih Sk. No:18/A Çaycuma / Zonguldak &bull; Tel: 0545 602 35 55</span>
+      </div>
+      <div>
+        <span>Tasarım Önizlemesi &bull; Doğrulanmış şube verileriyle hazırlanmıştır</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" aria-label="Hızlı İletişim Çubuğu">
+    <a href="tel:+905456023555" class="btn btn-outline-light">Hemen Ara</a>
+    <a href="#randevu" class="btn btn-primary">WhatsApp Randevu</a>
+  </div>
+
+  <script>
+    // Filter 12 inspection stations without layout jumps
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const testCards = document.querySelectorAll('#testsGrid .test-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.filter;
+        filterButtons.forEach((b) => b.classList.toggle('is-active', b === btn));
+        testCards.forEach((card) => {
+          const match = target === 'all' || card.dataset.cat === target;
+          card.hidden = !match;
+        });
+      });
+    });
+
+    // Interactive chip selection for WhatsApp pre-filled booking
+    const state = {
+      vehicle: '4x2 Binek',
+      pkg: 'Plus Paket',
+      timing: 'Bugün içinde'
+    };
+
+    document.querySelectorAll('.chip-row').forEach((row) => {
+      const group = row.dataset.group;
+      row.querySelectorAll('.chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          row.querySelectorAll('.chip').forEach((c) => c.classList.remove('is-selected'));
+          chip.classList.add('is-selected');
+          state[group] = chip.dataset.value;
+        });
+      });
+    });
+
+    function selectPkgPreset(pkgName) {
+      const pkgRow = document.getElementById('pkgChips');
+      if (!pkgRow) return;
+      pkgRow.querySelectorAll('.chip').forEach((c) => {
+        const isMatch = c.dataset.value === pkgName;
+        c.classList.toggle('is-selected', isMatch);
+        if (isMatch) state.pkg = pkgName;
+      });
+    }
+
+    function sendWhatsAppBooking(event) {
+      event.preventDefault();
+      const modelInput = document.getElementById('carModel');
+      const modelText = modelInput && modelInput.value.trim() ? modelInput.value.trim() : 'Belirtilmedi';
+      const msg = [
+        'Merhaba Dynobil Çaycuma (Yetkin Bey), oto ekspertiz randevusu almak istiyorum.',
+        '• Araç Sınıfı: ' + state.vehicle,
+        '• Paket / Kontrol: ' + state.pkg,
+        '• Araç Bilgisi: ' + modelText,
+        '• Tercih Edilen Zaman: ' + state.timing
+      ].join('\n');
+
+      const url = 'https://wa.me/905456023555?text=' + encodeURIComponent(msg);
+      const feedback = document.getElementById('formFeedback');
+      if (feedback) {
+        feedback.textContent = 'WhatsApp mesajı hazırlandı: ' + state.vehicle + ' / ' + state.pkg;
+      }
+      window.open(url, '_blank', 'noopener,noreferrer');
+      return false;
+    }
+  </script>
+</body>
+</html>

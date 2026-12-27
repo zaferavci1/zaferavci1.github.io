@@ -1,0 +1,1875 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F0F6FF" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F172A" />
+  <meta name="color-scheme" content="light" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Hospetal Veteriner Kliniği | Vet. Hek. Nebil Gök &amp; Vet. Hek. Fatma Yiğit</title>
+  <meta
+    name="description"
+    content="Hospetal Veteriner Kliniği: 0534 629 56 59 üzerinden 7/24 acil yönlendirme, koruyucu hekimlik, cerrahi, yoğun bakım, laboratuvar, mikroçip ve hızlı WhatsApp ön triyaj."
+  />
+  <style>
+    :root {
+      /* Daylight Sapphire & Sandstone Palette */
+      --bg: #F0F6FF;
+      --surface: #FFFFFF;
+      --surface-sapphire: #E4EEFF;
+      --sandstone: #FAF6EE;
+      --sandstone-strong: #F2E9D8;
+      --sandstone-border: #E5D7BE;
+      --ink: #0F172A;
+      --ink-2: #334155;
+      --muted: #475569;
+      --primary: #1D4ED8;
+      --primary-hover: #1E3A8A;
+      --primary-soft: #DBEAFE;
+      --primary-border: #BFDBFE;
+      --amber: #D97706;
+      --amber-hover: #B45309;
+      --amber-ink: #92400E;
+      --amber-soft: #FEF3C7;
+      --amber-border: #FDE68A;
+      --border: #DCE6F5;
+      --border-strong: #C2D4EE;
+      --success: #15803D;
+      --success-soft: #DCFCE7;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-sm: 0 8px 24px rgba(29, 78, 216, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 18px 42px rgba(30, 58, 138, 0.11), 0 2px 6px rgba(15, 23, 42, 0.05);
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-text-size-adjust: 100%;
+      overscroll-behavior-y: none;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    }
+
+    @media (min-width: 820px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      color: var(--ink);
+      letter-spacing: -0.025em;
+      line-height: 1.16;
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, a, [role="button"], .chip, .tab-btn, .service-card, summary {
+      touch-action: manipulation;
+    }
+
+    button, [role="button"], .chip, .tab-btn, .btn {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      font-family: inherit;
+    }
+
+    input, textarea, select {
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 28px;
+      }
+    }
+
+    /* Top utility bar */
+    .utility-bar {
+      background: var(--sandstone);
+      border-bottom: 1px solid var(--sandstone-border);
+      padding-top: env(safe-area-inset-top, 0px);
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 14px;
+      padding: 7px 0;
+    }
+
+    .utility-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+    }
+
+    .utility-extra {
+      display: none;
+    }
+
+    @media (min-width: 680px) {
+      .utility-extra {
+        display: inline;
+      }
+    }
+
+    .amber-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      color: var(--amber-ink);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--amber);
+      flex-shrink: 0;
+    }
+
+    .utility-phone {
+      font-weight: 700;
+      color: var(--primary-hover);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, var(--primary), var(--primary-hover));
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.24);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      font-size: 15.5px;
+      line-height: 1.15;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 2px;
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      padding: 8px 11px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-2);
+      white-space: nowrap;
+      transition: background-color 140ms var(--ease-out), color 140ms var(--ease-out);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .header-call-btn {
+      display: none;
+    }
+
+    @media (min-width: 480px) {
+      .header-call-btn {
+        display: inline-flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.2;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 13.5px;
+      border-radius: 10px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(29, 78, 216, 0.22);
+    }
+
+    .btn-amber {
+      background: var(--amber-hover);
+      color: #FFFFFF;
+      border-color: var(--amber);
+      box-shadow: 0 6px 16px rgba(180, 83, 9, 0.22);
+    }
+
+    .btn-sandstone {
+      background: var(--sandstone);
+      color: var(--ink);
+      border-color: var(--sandstone-border);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--primary-hover);
+      border-color: var(--primary-border);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .nav-link:hover {
+        background: var(--bg);
+        color: var(--primary);
+      }
+      .btn-primary:hover {
+        background: var(--primary-hover);
+      }
+      .btn-amber:hover {
+        background: var(--amber-hover);
+      }
+      .btn-sandstone:hover {
+        background: var(--sandstone-strong);
+      }
+      .btn-outline:hover {
+        background: var(--bg);
+        border-color: var(--primary);
+      }
+      .service-card:hover {
+        border-color: var(--primary-border);
+        box-shadow: var(--shadow-sm);
+      }
+      .chip:hover:not(.is-active) {
+        background: var(--surface-sapphire);
+        border-color: var(--primary-border);
+      }
+    }
+
+    /* Hero Section — Daylight Hospital Aesthetic */
+    .hero {
+      padding: 28px 0 36px;
+      background:
+        radial-gradient(900px 440px at 90% -10%, rgba(29, 78, 216, 0.08), transparent 60%),
+        radial-gradient(700px 380px at 5% 10%, rgba(217, 119, 6, 0.07), transparent 60%),
+        linear-gradient(180deg, #F0F6FF 0%, #FFFFFF 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 48px 0 56px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 36px;
+        align-items: center;
+      }
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-2);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .badge-sapphire {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: var(--primary-hover);
+    }
+
+    .badge-amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber-ink);
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 46px);
+      font-weight: 800;
+      margin-bottom: 14px;
+      color: var(--ink);
+    }
+
+    .hero h1 .accent-sapphire {
+      color: var(--primary);
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      color: var(--ink-2);
+      max-width: 58ch;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .hero-cta-row .btn {
+      flex: 1 1 220px;
+    }
+
+    @media (min-width: 560px) {
+      .hero-cta-row .btn {
+        flex: 0 1 auto;
+      }
+    }
+
+    .hero-meta-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 14px 16px;
+      background: var(--sandstone);
+      border: 1px solid var(--sandstone-border);
+      border-radius: var(--radius-md);
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+
+    @media (min-width: 600px) {
+      .hero-meta-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px 18px;
+      }
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .meta-item strong {
+      display: block;
+      color: var(--ink);
+      font-size: 13.5px;
+    }
+
+    /* Hero Triage & Trust Card */
+    .triage-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .triage-card-head {
+      padding: 18px 20px;
+      background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary) 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .triage-card-head h2 {
+      color: #FFFFFF;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .triage-card-head p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.88);
+      margin-top: 2px;
+    }
+
+    .rating-chip {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      padding: 6px 11px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      flex-shrink: 0;
+    }
+
+    .rating-chip strong {
+      font-size: 15px;
+      color: #FFFFFF;
+      line-height: 1.1;
+    }
+
+    .rating-chip span {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .triage-card-body {
+      padding: 18px 20px 20px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .hours-band {
+      display: grid;
+      gap: 8px;
+      padding: 12px 14px;
+      background: var(--sandstone);
+      border: 1px solid var(--sandstone-border);
+      border-radius: var(--radius-sm);
+    }
+
+    .hours-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    .hours-row span {
+      color: var(--ink-2);
+    }
+
+    .hours-row strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .hours-row .tag-amber {
+      color: var(--amber-ink);
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .quick-intents {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .intent-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      text-align: left;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .intent-btn:active {
+      transform: scale(0.97);
+    }
+
+    .intent-btn strong {
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .intent-btn span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .intent-btn.is-urgent {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+    }
+
+    .intent-btn.is-urgent strong {
+      color: var(--amber-ink);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .intent-btn:hover {
+        border-color: var(--primary);
+        background: var(--surface-sapphire);
+      }
+      .intent-btn.is-urgent:hover {
+        border-color: var(--amber);
+        background: #FDE68A;
+      }
+    }
+
+    /* Section Base */
+    .section {
+      padding: 44px 0;
+    }
+
+    @media (min-width: 900px) {
+      .section {
+        padding: 64px 0;
+      }
+    }
+
+    .section-sandstone {
+      background: var(--sandstone);
+      border-top: 1px solid var(--sandstone-border);
+      border-bottom: 1px solid var(--sandstone-border);
+    }
+
+    .section-white {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 24px;
+      max-width: 68ch;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+
+    .section-head h2 {
+      font-size: clamp(24px, 3.6vw, 34px);
+      font-weight: 800;
+    }
+
+    .section-head p {
+      color: var(--ink-2);
+      font-size: 16px;
+    }
+
+    /* Filter Chips & Services */
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .chip:active {
+      transform: scale(0.97);
+    }
+
+    .chip.is-active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 620px) {
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 980px) {
+      .services-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 160ms var(--ease-out), border-color 160ms ease, box-shadow 160ms ease, opacity 180ms var(--ease-out);
+    }
+
+    .service-card.is-hidden {
+      display: none;
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--bg);
+      border: 1px solid var(--primary-border);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+    }
+
+    .service-icon.is-amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber-ink);
+    }
+
+    .service-card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--ink-2);
+      flex: 1;
+    }
+
+    .service-action {
+      margin-top: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px 0;
+      text-align: left;
+    }
+
+    /* Interactive WhatsApp Triage Form */
+    .triage-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .triage-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 28px;
+        align-items: start;
+      }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 640px) {
+      .panel {
+        padding: 26px;
+      }
+    }
+
+    .field-group {
+      margin-bottom: 18px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .seg-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .seg-btn {
+      padding: 9px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink-2);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 130ms var(--ease-out), background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .seg-btn:active {
+      transform: scale(0.97);
+    }
+
+    .seg-btn.is-active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .seg-btn.is-urgent.is-active {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #FFFFFF;
+    }
+
+    .input-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.4;
+      transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .input-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+    }
+
+    .preview-box {
+      background: var(--bg);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .preview-msg {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 14.5px;
+      color: var(--ink);
+      white-space: pre-line;
+      line-height: 1.55;
+    }
+
+    .preview-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .copy-feedback {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--success);
+      min-height: 20px;
+    }
+
+    /* Team & Verified Reviews */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .two-col {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .vet-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .vet-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      color: var(--primary-hover);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+
+    .vet-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .vet-role {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 3px 0 8px;
+    }
+
+    .vet-card p {
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    .review-stars {
+      color: var(--amber);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .review-quote {
+      font-size: 14.5px;
+      color: var(--ink-2);
+    }
+
+    .review-author {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Guide Tabs (Vaccine & Disaster Prep from clinic portal) */
+    .tab-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 130ms var(--ease-out), background-color 150ms ease, color 150ms ease;
+    }
+
+    .tab-btn:active {
+      transform: scale(0.97);
+    }
+
+    .tab-btn.is-active {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .tab-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .tab-panel.is-active {
+      display: block;
+    }
+
+    .schedule-list {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .schedule-list li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .schedule-list li strong {
+      color: var(--primary-hover);
+      font-weight: 700;
+    }
+
+    /* Location & Directory Transparency */
+    .location-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .location-card.is-sandstone {
+      background: var(--sandstone);
+      border-color: var(--sandstone-border);
+    }
+
+    .location-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .location-card p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+    }
+
+    .location-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      padding: 28px 0 34px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-strong);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 10px;
+      box-shadow: 0 -8px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    @media (min-width: 820px) {
+      .mobile-bar {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="amber-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>7/24 Acil • 07:00–23:00 Hat</span>
+        </span>
+        <span class="utility-extra">Hospetal Veteriner Kliniği • Vet. Hek. Nebil Gök</span>
+      </div>
+      <a class="utility-phone tabular" href="tel:+905346295659">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>0534 629 56 59</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Hospetal Veteriner Kliniği Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/><circle cx="12" cy="12" r="9" opacity="0.35"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Hospetal Veteriner</span>
+          <span class="brand-sub">Vet. Hek. Nebil Gök<span class="utility-extra"> &amp; Fatma Yiğit</span></span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana gezinme">
+        <a class="nav-link" href="#hizmetler">Hizmetler</a>
+        <a class="nav-link" href="#randevu">Ön Triyaj</a>
+        <a class="nav-link" href="#hekimler">Hekimler</a>
+        <a class="nav-link" href="#rehber">Aşı Rehberi</a>
+        <a class="nav-link" href="#konum">Konum</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sandstone btn-sm tabular header-call-btn" href="tel:+905346295659">Ara</a>
+        <a class="btn btn-primary btn-sm" href="#randevu">Randevu Al</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges">
+            <span class="badge badge-sapphire">4.9 / 5 Google Puanı • 107 Yorum</span>
+            <span class="badge badge-amber">07:00–23:00 Hatay Kaydı &amp; 7/24 Urla Acil</span>
+          </div>
+          <h1>
+            Minik dostlarınız için <span class="accent-sapphire">gün ışığında güven veren</span> veteriner bakımı.
+          </h1>
+          <p class="hero-lead">
+            Vet. Hek. Nebil Gök ve Cerrahi Bilim Uzmanı Vet. Hek. Fatma Yiğit yönetimindeki Hospetal Veteriner Kliniği; koruyucu hekimlik, genel cerrahi, laboratuvar, görüntüleme ve yoğun bakım hizmetlerini tek noktada toplar.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#randevu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>WhatsApp Ön Triyaj Başlat</span>
+            </a>
+            <a class="btn btn-amber tabular" href="tel:+905346295659">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>0534 629 56 59 — Acil Ara</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Aktif Klinik Merkezi (Urla / İzmir)</strong>
+                <span>Hacı İsa Mah., 75. Yıl Cumhuriyet Cad. No:37/B</span>
+              </div>
+            </div>
+            <div class="meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <strong>Defne / Hatay Rehber Hattı Notu</strong>
+                <span>Turunçlu Cad. No:77/D (07:00–23:00) aynı 0534 629 56 59 hattına bağlıdır.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Clinical Status Card -->
+        <aside class="triage-card" aria-label="Hızlı Triyaj ve Klinik Saat Özeti">
+          <div class="triage-card-head">
+            <div>
+              <h2>Hızlı Triyaj &amp; Danışma</h2>
+              <p>Tek dokunuşla ön bilgi oluşturun</p>
+            </div>
+            <div class="rating-chip" aria-label="Google puanı 4.9 üzerinden 5, 107 yorum">
+              <strong class="tabular">4.9 ★</strong>
+              <span>107 Google yorumu</span>
+            </div>
+          </div>
+
+          <div class="triage-card-body">
+            <div class="hours-band">
+              <div class="hours-row">
+                <span>Urla Merkez Klinik</span>
+                <span class="tag-amber">7/24 Açık</span>
+              </div>
+              <div class="hours-row">
+                <span>Hatay/Defne Rehber Saati</span>
+                <strong class="tabular">07:00 – 23:00 (Teyitli)</strong>
+              </div>
+              <div class="hours-row">
+                <span>Doğrudan Hat</span>
+                <strong class="tabular">0534 629 56 59</strong>
+              </div>
+            </div>
+
+            <div>
+              <p style="font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 8px;">
+                İhtiyacınızı seçin — WhatsApp formunu hazır dolduralım:
+              </p>
+              <div class="quick-intents">
+                <button type="button" class="intent-btn is-urgent" data-quick-service="Acil Müdahale (7/24)" data-quick-slot="Acil — Hemen">
+                  <strong>Acil Durum</strong>
+                  <span>Öncelikli yönlendirme</span>
+                </button>
+                <button type="button" class="intent-btn" data-quick-service="Genel Muayene" data-quick-slot="Sabah (07:00–12:00)">
+                  <strong>Genel Muayene</strong>
+                  <span>Kedi, köpek ve kuş</span>
+                </button>
+                <button type="button" class="intent-btn" data-quick-service="Aşılama &amp; Mikroçip" data-quick-slot="Öğleden Sonra (12:00–18:00)">
+                  <strong>Aşı &amp; Mikroçip</strong>
+                  <span>Yavru &amp; yetişkin takvimi</span>
+                </button>
+                <button type="button" class="intent-btn" data-quick-service="Cerrahi / Kısırlaştırma" data-quick-slot="Akşam (18:00–23:00)">
+                  <strong>Cerrahi &amp; Operasyon</strong>
+                  <span>Uzman cerrahi ekip</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-white" id="hizmetler">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Klinik Birimlerimiz</span>
+          <h2>Koruyucu hekimlikten yoğun bakıma tüm birimler</h2>
+          <p>
+            Klinik portalındaki tüm birimler eksiksiz ve anlaşılır biçimde düzenlendi; her karttan doğrudan randevu ön bilgisi başlatabilirsiniz.
+          </p>
+        </div>
+
+        <div class="chip-row" role="tablist" aria-label="Hizmet kategorileri">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">Tüm Hizmetler (8)</button>
+          <button type="button" class="chip" data-filter="tibbi" aria-pressed="false">Tıbbi &amp; Cerrahi</button>
+          <button type="button" class="chip" data-filter="koruyucu" aria-pressed="false">Koruyucu &amp; Tanı</button>
+          <button type="button" class="chip" data-filter="bakim" aria-pressed="false">Bakım &amp; Beslenme</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card" data-category="tibbi">
+            <div class="service-icon is-amber" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>7/24 Acil &amp; Yoğun Bakım</h3>
+            <p>Ameliyat sonrası uyanma, kritik vakalar ve solunum yolu desteği gerektiren hastalar için kesintisiz takip.</p>
+            <button type="button" class="service-action" data-quick-service="Acil Müdahale (7/24)" data-quick-slot="Acil — Hemen">Acil Triyaj Başlat →</button>
+          </article>
+
+          <article class="service-card" data-category="koruyucu">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </div>
+            <h3>Koruyucu Hekimlik &amp; Aşı</h3>
+            <p>İç-dış parazit uygulamaları, kedi-köpek aşı programları ve hekim onaylı resmi aşı karnesi düzenlemesi.</p>
+            <button type="button" class="service-action" data-quick-service="Aşılama &amp; Mikroçip">Aşı Randevusu Al →</button>
+          </article>
+
+          <article class="service-card" data-category="tibbi">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+            </div>
+            <h3>Genel Muayene</h3>
+            <p>Kedi ve köpeklerin yanı sıra evcil ve yırtıcı kuşlar için ayrıntılı fiziksel muayene ve erken teşhis.</p>
+            <button type="button" class="service-action" data-quick-service="Genel Muayene">Muayene Planla →</button>
+          </article>
+
+          <article class="service-card" data-category="tibbi">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/></svg>
+            </div>
+            <h3>Genel Cerrahi &amp; Kısırlaştırma</h3>
+            <p>Kaza-travma girişimleri, yumuşak doku operasyonları ile dişi ve erkek kedi/köpek kısırlaştırma cerrahisi.</p>
+            <button type="button" class="service-action" data-quick-service="Cerrahi / Kısırlaştırma">Cerrahi Bilgi Al →</button>
+          </article>
+
+          <article class="service-card" data-category="koruyucu">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/></svg>
+            </div>
+            <h3>Laboratuvar, Röntgen &amp; USG</h3>
+            <p>Dahiliye vakalarında hızlı tanı için kan analizleri, radyografi ve ultrasonografik görüntüleme.</p>
+            <button type="button" class="service-action" data-quick-service="Genel Muayene">Tetkik Sor →</button>
+          </article>
+
+          <article class="service-card" data-category="tibbi">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+            </div>
+            <h3>Doğum &amp; Jinekoloji</h3>
+            <p>Gebelik takibi, güç doğum müdahaleleri ve dişi üreme sağlığı hastalıklarının tanı ve tedavisi.</p>
+            <button type="button" class="service-action" data-quick-service="Genel Muayene">Danışma Al →</button>
+          </article>
+
+          <article class="service-card" data-category="koruyucu">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4"/><path d="M7 14h10"/></svg>
+            </div>
+            <h3>Mikroçip Uygulama</h3>
+            <p>15 haneli kalıcı kimliklendirme çipi uygulaması ve resmi pasaport/kayıt işlemlerinin tamamlanması.</p>
+            <button type="button" class="service-action" data-quick-service="Aşılama &amp; Mikroçip">Çip Randevusu →</button>
+          </article>
+
+          <article class="service-card" data-category="bakim">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </div>
+            <h3>Kuaför, Banyo &amp; Reçeteli Mama</h3>
+            <p>Hijyenik koşullarda tıraş, ilaçlı banyo, tırnak kesimi ile veteriner diyet ve reçeteli mama temini.</p>
+            <button type="button" class="service-action" data-quick-service="Kuaför &amp; Reçeteli Mama">Bakım / Mama Sor →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Triage Builder -->
+    <section class="section" id="randevu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Doğrudan WhatsApp Ön Triyaj</span>
+          <h2>Aramadan önce şikayeti veya işlemi tek ekranda iletin</h2>
+          <p>
+            Evcil dostunuzun türünü, işlemini ve uygun zaman dilimini seçin; sistem 0534 629 56 59 WhatsApp hattına hazır mesajı otomatik oluşturur.
+          </p>
+        </div>
+
+        <div class="triage-layout">
+          <form class="panel" id="triageForm" onsubmit="return false;">
+            <div class="field-group">
+              <span class="field-label">1. Evcil Dostunuzun Türü</span>
+              <div class="seg-grid" data-group="pet">
+                <button type="button" class="seg-btn is-active" data-value="Kedi">Kedi</button>
+                <button type="button" class="seg-btn" data-value="Köpek">Köpek</button>
+                <button type="button" class="seg-btn" data-value="Kuş / Diğer">Kuş / Diğer</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. İşlem veya Aciliyet Durumu</span>
+              <div class="seg-grid" data-group="service">
+                <button type="button" class="seg-btn is-urgent" data-value="Acil Müdahale (7/24)">Acil Müdahale (7/24)</button>
+                <button type="button" class="seg-btn is-active" data-value="Genel Muayene">Genel Muayene</button>
+                <button type="button" class="seg-btn" data-value="Aşılama &amp; Mikroçip">Aşılama &amp; Mikroçip</button>
+                <button type="button" class="seg-btn" data-value="Cerrahi / Kısırlaştırma">Cerrahi / Kısırlaştırma</button>
+                <button type="button" class="seg-btn" data-value="Kuaför &amp; Reçeteli Mama">Kuaför &amp; Reçeteli Mama</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">3. Tercih Edilen Zaman Dilimi</span>
+              <div class="seg-grid" data-group="slot">
+                <button type="button" class="seg-btn is-urgent" data-value="Acil — Hemen">Acil — Hemen</button>
+                <button type="button" class="seg-btn is-active" data-value="Sabah (07:00–12:00)">Sabah (07:00–12:00)</button>
+                <button type="button" class="seg-btn" data-value="Öğleden Sonra (12:00–18:00)">Öğleden Sonra (12:00–18:00)</button>
+                <button type="button" class="seg-btn" data-value="Akşam (18:00–23:00)">Akşam (18:00–23:00)</button>
+              </div>
+            </div>
+
+            <div class="field-group" style="margin-bottom: 0;">
+              <label class="field-label" for="petNote">4. Kısa Belirti veya Not (İsteğe bağlı)</label>
+              <textarea
+                id="petNote"
+                class="input-control"
+                rows="3"
+                enterkeyhint="send"
+                placeholder="Örn: 4 aylık tekir kedi, ilk karma aşı zamanı veya iştahsızlık..."
+              ></textarea>
+            </div>
+          </form>
+
+          <div class="preview-box" aria-live="polite">
+            <div>
+              <span class="amber-pill" style="margin-bottom: 8px;">Hazır WhatsApp Mesajı</span>
+              <h3 style="font-size: 18px; font-weight: 800;">0534 629 56 59 Hattına İletilecek Özet</h3>
+            </div>
+
+            <div class="preview-msg" id="waPreview"></div>
+
+            <div class="preview-actions">
+              <a
+                id="waSendBtn"
+                class="btn btn-primary"
+                href="https://wa.me/905346295659"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>WhatsApp ile Gönder</span>
+              </a>
+              <button type="button" id="copyMsgBtn" class="btn btn-sandstone">
+                <span>Mesajı Kopyala</span>
+              </button>
+              <a class="btn btn-outline tabular" href="tel:+905346295659">
+                <span>Acil Durumda Direkt Ara: 0534 629 56 59</span>
+              </a>
+            </div>
+            <div class="copy-feedback" id="copyFeedback" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Veterinary Team & Real Verified Reviews -->
+    <section class="section section-white" id="hekimler">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Hekim Kadrosu &amp; Hasta Sahibi Görüşleri</span>
+          <h2>4.9 puan ve 107 gerçek değerlendirmenin arkasındaki ekip</h2>
+          <p>
+            Aşağıdaki hekim bilgileri klinik resmi kayıtlarından, değerlendirmeler ise Pati Mahallesi üzerinden aktarılan Google yorumlarından birebir alınmıştır.
+          </p>
+        </div>
+
+        <div class="two-col">
+          <article class="vet-card">
+            <div class="vet-avatar" aria-hidden="true">NG</div>
+            <div>
+              <h3>Vet. Hek. Nebil Gök</h3>
+              <div class="vet-role">Sorumlu Veteriner Hekim</div>
+              <p>
+                Hospetal Veteriner Hekim Muayenehanesi (Defne / Hatay) ve Urla Hospetal Veteriner Kliniği kurucu hekimi. Fiziksel muayene hassasiyeti, sokak hayvanlarına desteği ve şeffaf bilgilendirmesiyle yorumlarda öne çıkar.
+              </p>
+            </div>
+          </article>
+
+          <article class="vet-card">
+            <div class="vet-avatar" aria-hidden="true">FY</div>
+            <div>
+              <h3>Vet. Hek. Fatma Yiğit</h3>
+              <div class="vet-role">Cerrahi Bilim Uzmanı Veteriner Hekim</div>
+              <p>
+                Genel cerrahi, kısırlaştırma operasyonları, travma müdahaleleri ve yoğun bakım süreçlerinde aktif görev alır.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 yıldız">★★★★★</span>
+              <span style="color: var(--muted);">Google Yorumu • 7 ay önce</span>
+            </div>
+            <p class="review-quote">
+              “İki kedi ve bi köpeğimin veterinerleri, her türlü ilgi alaka, kaliteli hizmet mevcut. İşini gerçekten çok seven Nebil Bey ve Fatma Hanım'a çok teşekkür ederim.”
+            </p>
+            <span class="review-author">ezgi altay</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 yıldız">★★★★★</span>
+              <span style="color: var(--muted);">Google Yorumu • 5 ay önce</span>
+            </div>
+            <p class="review-quote">
+              “Kedilerin, köpeklerin hatta martıların bile hekimleri Nebil Bey ve Fatma Hanım; doğru ve güvenilir teşhis, tedavi, güler yüzlü ve sorun çözmeye odaklı ekipleri.”
+            </p>
+            <span class="review-author">Ayşe Manolya Genç</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 yıldız">★★★★★</span>
+              <span style="color: var(--muted);">Google Yorumu • 6 ay önce</span>
+            </div>
+            <p class="review-quote">
+              “Hem benim çocuklarımın hem barınak çocuklarımızın merhametli veteriner hekimlerinin olduğu bir klinik. Bütün vakalarda en ince detayına kadar anlatıp aklımızda hiçbir soru bırakmıyorlar.”
+            </p>
+            <span class="review-author">Figen Akgül</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-stars" aria-label="5 yıldız">★★★★★</span>
+              <span style="color: var(--muted);">Google Yorumu • 9 ay önce</span>
+            </div>
+            <p class="review-quote">
+              “Sokak köpeğimiz için acilen gittik, çok ilgililerdi. Hemen gerekli bilgiyi verip tedavisini uyguladılar. Hekimler çok saygılı ve ilgililer.”
+            </p>
+            <span class="review-author">Elif Somuncu</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Health & Disaster Preparedness Guide -->
+    <section class="section section-sandstone" id="rehber">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Klinik Sağlık Portalı</span>
+          <h2>Aşı takvimi ve deprem hazırlık özeti</h2>
+          <p>
+            Klinik portalındaki sağlık ve afet rehberlerinden derlenen temel takip adımları. Kesin doz ve zamanlama muayene sonrası hekiminizce belirlenir.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Sağlık rehberi sekmeleri">
+          <button type="button" class="tab-btn is-active" data-tab="kedi" role="tab" aria-selected="true">Kedi Aşı Takvimi</button>
+          <button type="button" class="tab-btn" data-tab="kopek" role="tab" aria-selected="false">Köpek Aşıları</button>
+          <button type="button" class="tab-btn" data-tab="deprem" role="tab" aria-selected="false">Deprem &amp; Afet Planı</button>
+        </div>
+
+        <div class="tab-panel is-active" id="tab-kedi" role="tabpanel">
+          <h3 style="font-size: 18px; font-weight: 800;">Yavru Kedi Standart Koruyucu Program</h3>
+          <p style="font-size: 14.5px; color: var(--ink-2); margin-top: 6px;">
+            Parazitler bağışıklık sistemini baskıladığı için program önce iç-dış parazit arındırmasıyla başlar; 1 yaştan sonra her yıl 1 Karma, 1 Lösemi ve 1 Kuduz aşısı tekrarlanır.
+          </p>
+          <ul class="schedule-list">
+            <li><strong>6–8 Haftalık</strong><span>Genel Kontrol + İç ve Dış Parazit Uygulaması (2 ayda bir)</span></li>
+            <li><strong>8–10 Haftalık</strong><span>Genel Kontrol + Karma Aşı I. Doz</span></li>
+            <li><strong>9–11 Haftalık</strong><span>Genel Kontrol + Lösemi (Leukemia) Aşısı I. Doz</span></li>
+            <li><strong>10–12 Haftalık</strong><span>Genel Kontrol + Karma Aşı II. Doz</span></li>
+            <li><strong>11–13 Haftalık</strong><span>Genel Kontrol + Lösemi Aşısı II. Doz</span></li>
+            <li><strong>12–14 Haftalık</strong><span>Genel Kontrol + Kuduz Aşısı (3 aydan küçüklere yapılmaz)</span></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="tab-kopek" role="tabpanel">
+          <h3 style="font-size: 18px; font-weight: 800;">Köpeklerde Temel Aşı ve Parazit Koruması</h3>
+          <p style="font-size: 14.5px; color: var(--ink-2); margin-top: 6px;">
+            Yavru ve yetişkin köpeklerde ırk ve yaşam alanına göre hekim tarafından planlanan başlıca koruyucu uygulamalar:
+          </p>
+          <ul class="schedule-list">
+            <li><strong>Karma Aşı (5'li Koruma)</strong><span>Parvovirüs, Distemper (Gençlik Hastalığı), Adenovirüs Tip-2, Parainfluenza, Leptospira</span></li>
+            <li><strong>Bronchine (Bordetella)</strong><span>Enjeksiyonla 3 hafta sonra tekrar; nazal uygulamada tek doz</span></li>
+            <li><strong>Corona Virus Aşısı</strong><span>Viral sindirim sistemi enfeksiyonlarına karşı koruma</span></li>
+            <li><strong>Kuduz &amp; İç-Dış Parazit</strong><span>Rabies virüsü ve kene, pire, tenya gibi parazitlere karşı düzenli takip</span></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="tab-deprem" role="tabpanel">
+          <h3 style="font-size: 18px; font-weight: 800;">Olası Bir Deprem Durumu İçin Evcil Hayvan Hazırlığı</h3>
+          <p style="font-size: 14.5px; color: var(--ink-2); margin-top: 6px;">
+            Klinik blogundaki afet hazırlık rehberinden öne çıkan temel önlemler:
+          </p>
+          <ul class="schedule-list">
+            <li><strong>Taşıma Kutusu Alışkanlığı</strong><span>Tatbikatlarda taşıyıcı kutuya giriş pratiği olası tahliyeyi hızlandırır</span></li>
+            <li><strong>2 Günlük Su ve Mama Stoğu</strong><span>Deprem sonrası erişim zorluğuna karşı taşıma çantasında hazır bulundurun</span></li>
+            <li><strong>Düzenli İlaç ve Tanı Notu</strong><span>Özel tedavi gören dostlarınızın ilaçlarını ve mikroçip bilgisini çantaya ekleyin</span></li>
+            <li><strong>Kuş &amp; Kemirgen İhtiyaçları</strong><span>Yem, tuz ve kalsiyum taşı gibi temel destekleri yedekleyin</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Directory Verification Section -->
+    <section class="section" id="konum">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Konum &amp; Rehber Doğrulaması</span>
+          <h2>Aktif klinik adresi ve Hatay / Defne kayıt netliği</h2>
+          <p>
+            Aynı 0534 629 56 59 hattı internette hem Defne / Hatay eski muayenehane rehberlerinde hem de aktif Urla / İzmir kliniğinde göründüğü için ziyaret öncesi karışıklığı önlüyoruz.
+          </p>
+        </div>
+
+        <div class="two-col">
+          <article class="location-card">
+            <span class="badge badge-sapphire" style="align-self: flex-start;">Aktif 7/24 Merkez Klinik</span>
+            <h3>Urla Hospetal Veteriner Kliniği (İzmir)</h3>
+            <p>
+              <strong>Adres:</strong> Hacı İsa Mah., 75. Yıl Cumhuriyet Cad. No:37/B, 35430 Urla / İzmir<br />
+              <strong>Saatler:</strong> Haftanın 7 günü 24 saat açık<br />
+              <strong>Telefon / WhatsApp:</strong> <span class="tabular">0534 629 56 59</span>
+            </p>
+            <div class="location-actions">
+              <a class="btn btn-primary btn-sm" href="https://goo.gl/maps/scJvAjwXw3WzoUnu5" target="_blank" rel="noopener noreferrer">Haritada Yol Tarifi Al</a>
+              <a class="btn btn-outline btn-sm tabular" href="tel:+905346295659">0534 629 56 59 Ara</a>
+            </div>
+          </article>
+
+          <article class="location-card is-sandstone">
+            <span class="badge badge-amber" style="align-self: flex-start;">Defne / Hatay Rehber Kaydı Notu</span>
+            <h3>Hospetal Veteriner Hekim Muayenehanesi</h3>
+            <p>
+              <strong>Rehber Adresi:</strong> Akdeniz Mah., Turunçlu Cad., Akdeniz Apt. No:77/D, 31160 Defne / Hatay<br />
+              <strong>Rehber Saati:</strong> 07:00–23:00 (bazı dizinlerde saat belirtilmemiş)<br />
+              <strong>Durum:</strong> Vet. Hek. Nebil Gök aynı 0534 629 56 59 hattıyla güncel olarak Urla merkezde hizmet vermektedir; Hatay kaydından ulaşıyorsanız yola çıkmadan telefonla teyit alınız.
+            </p>
+            <div class="location-actions">
+              <a class="btn btn-amber btn-sm" href="#randevu">WhatsApp ile Teyit Al</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Hospetal Veteriner Kliniği</strong> — Vet. Hek. Nebil Gök &amp; Cerrahi Bilim Uzmanı Vet. Hek. Fatma Yiğit
+      </div>
+      <div class="tabular">
+        Doğrudan Hat: <a href="tel:+905346295659" style="color: var(--primary); font-weight: 700;">0534 629 56 59</a> • Tasarım Önizlemesi (noindex)
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-bar" role="region" aria-label="Hızlı iletişim çubuğu">
+    <a class="btn btn-sandstone tabular" href="tel:+905346295659">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Hemen Ara</span>
+    </a>
+    <a class="btn btn-primary" href="#randevu">
+      <span>WhatsApp Ön Triyaj</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      const state = {
+        pet: 'Kedi',
+        service: 'Genel Muayene',
+        slot: 'Sabah (07:00–12:00)',
+        note: ''
+      };
+
+      const previewEl = document.getElementById('waPreview');
+      const waBtn = document.getElementById('waSendBtn');
+      const copyBtn = document.getElementById('copyMsgBtn');
+      const copyFeedback = document.getElementById('copyFeedback');
+      const noteInput = document.getElementById('petNote');
+
+      function buildMessage() {
+        const lines = [
+          'Merhaba Hospetal Veteriner Kliniği,',
+          '• Dostumuz: ' + state.pet,
+          '• İşlem / Durum: ' + state.service,
+          '• Tercih Edilen Zaman: ' + state.slot
+        ];
+        const trimmed = state.note.trim();
+        if (trimmed) {
+          lines.push('• Kısa Not: ' + trimmed);
+        }
+        lines.push('Uygunluk ve konum teyidi için bilgi rica ediyorum.');
+        return lines.join('\n');
+      }
+
+      function syncTriage() {
+        const msg = buildMessage();
+        previewEl.textContent = msg;
+        waBtn.href = 'https://wa.me/905346295659?text=' + encodeURIComponent(msg);
+      }
+
+      function setGroupValue(groupName, value) {
+        state[groupName] = value;
+        const group = document.querySelector('[data-group="' + groupName + '"]');
+        if (!group) return;
+        group.querySelectorAll('.seg-btn').forEach(function (btn) {
+          btn.classList.toggle('is-active', btn.dataset.value === value);
+        });
+        syncTriage();
+      }
+
+      document.querySelectorAll('.seg-grid').forEach(function (group) {
+        const groupName = group.dataset.group;
+        group.addEventListener('click', function (e) {
+          const btn = e.target.closest('.seg-btn');
+          if (!btn) return;
+          setGroupValue(groupName, btn.dataset.value);
+        });
+      });
+
+      document.querySelectorAll('[data-quick-service]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          setGroupValue('service', trigger.dataset.quickService);
+          if (trigger.dataset.quickSlot) {
+            setGroupValue('slot', trigger.dataset.quickSlot);
+          }
+          const target = document.getElementById('randevu');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      noteInput.addEventListener('input', function () {
+        state.note = noteInput.value;
+        syncTriage();
+      });
+
+      copyBtn.addEventListener('click', function () {
+        const msg = buildMessage();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(msg).then(function () {
+            copyFeedback.textContent = 'Mesaj panoya kopyalandı.';
+            setTimeout(function () { copyFeedback.textContent = ''; }, 2400);
+          }).catch(function () {
+            copyFeedback.textContent = 'WhatsApp ile Gönder butonundan doğrudan açabilirsiniz.';
+          });
+        } else {
+          copyFeedback.textContent = 'WhatsApp ile Gönder butonundan doğrudan açabilirsiniz.';
+        }
+      });
+
+      // Service filter chips
+      const filterChips = document.querySelectorAll('[data-filter]');
+      const serviceCards = document.querySelectorAll('#servicesGrid .service-card');
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const filter = chip.dataset.filter;
+          filterChips.forEach(function (c) {
+            const active = c === chip;
+            c.classList.toggle('is-active', active);
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          serviceCards.forEach(function (card) {
+            const show = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('is-hidden', !show);
+          });
+        });
+      });
+
+      // Health guide tabs
+      const tabBtns = document.querySelectorAll('[data-tab]');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetId = 'tab-' + btn.dataset.tab;
+          tabBtns.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          tabPanels.forEach(function (p) {
+            p.classList.toggle('is-active', p.id === targetId);
+          });
+        });
+      });
+
+      syncTriage();
+    })();
+  </script>
+</body>
+</html>
